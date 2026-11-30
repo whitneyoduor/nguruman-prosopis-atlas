@@ -1,0 +1,2689 @@
+[
+  {
+    "id": "stagec_prosopis_class",
+    "file": "KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif",
+    "pngPath": "/layers/stagec_prosopis_class.png",
+    "title": "Prosopis Presence — Stage-C Final Ensemble (10m)",
+    "shortTitle": "Prosopis Distribution (Stage-C 10m)",
+    "category": "distribution",
+    "era": "2016–2025 (Stage-C)",
+    "resolutionLabel": "10 m (Sentinel-2 Mosaic)",
+    "description": "Final Stage-C two-tile Sentinel-2 (T36MZC + T36MZD) 10m Prosopis juliflora distribution derived from a 6-model ensemble (RF, XGB, HGB, Stacked Logit, MLP, TabPFN_V2) at calibrated decision threshold 0.615, stratified by training domain applicability.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.361252,
+        35.994132
+      ],
+      [
+        -1.039995,
+        36.683146
+      ]
+    ],
+    "nativeSize": "7651 × 14616 (16 bands)",
+    "fileSizeMB": 3292.42,
+    "legend": [
+      {
+        "value": 2,
+        "label": "Prosopis Present — In Training Domain (2)",
+        "color": "#059669"
+      },
+      {
+        "value": 1,
+        "label": "Prosopis Present — Extrapolated / Out-of-Domain (1)",
+        "color": "#f59e0b"
+      },
+      {
+        "value": 0,
+        "label": "Non-Prosopis / Background (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7404.3,
+        "classes": {
+          "0": {
+            "pct": 92.37,
+            "km2": 6839.3
+          },
+          "1": {
+            "pct": 2.34,
+            "km2": 173.6
+          },
+          "2": {
+            "pct": 5.29,
+            "km2": 391.4
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1797.7,
+          "classes": {
+            "0": {
+              "pct": 95.7,
+              "km2": 1720.4
+            },
+            "1": {
+              "pct": 1.77,
+              "km2": 31.8
+            },
+            "2": {
+              "pct": 2.53,
+              "km2": 45.4
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1871.9,
+          "classes": {
+            "0": {
+              "pct": 91.66,
+              "km2": 1715.8
+            },
+            "1": {
+              "pct": 3.47,
+              "km2": 64.9
+            },
+            "2": {
+              "pct": 4.87,
+              "km2": 91.1
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1037.8,
+          "classes": {
+            "0": {
+              "pct": 90.36,
+              "km2": 937.7
+            },
+            "1": {
+              "pct": 1.92,
+              "km2": 19.9
+            },
+            "2": {
+              "pct": 7.72,
+              "km2": 80.1
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.1,
+          "classes": {
+            "0": {
+              "pct": 90.46,
+              "km2": 2156.6
+            },
+            "1": {
+              "pct": 2.3,
+              "km2": 54.9
+            },
+            "2": {
+              "pct": 7.24,
+              "km2": 172.6
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 98.65,
+              "km2": 308.7
+            },
+            "1": {
+              "pct": 0.65,
+              "km2": 2
+            },
+            "2": {
+              "pct": 0.7,
+              "km2": 2.2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "stagec_prosopis_prob",
+    "file": "KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif",
+    "pngPath": "/layers/stagec_prosopis_prob.png",
+    "title": "Prosopis Calibrated Probability Surface (Stage-C 10m)",
+    "shortTitle": "Prosopis Probability (10m)",
+    "category": "distribution",
+    "era": "2016–2025 (Stage-C)",
+    "resolutionLabel": "10 m (Sentinel-2 Mosaic)",
+    "description": "Continuous calibrated ensemble consensus probability (0.03–0.92; classification threshold 0.615). Reveals dense invasion cores along Nguruman floodplains and transitional colonization fronts.",
+    "type": "continuous",
+    "bounds": [
+      [
+        -2.361252,
+        35.994132
+      ],
+      [
+        -1.039995,
+        36.683146
+      ]
+    ],
+    "nativeSize": "7651 × 14616 (16 bands)",
+    "fileSizeMB": 3292.42,
+    "legend": [
+      {
+        "value": 0.75,
+        "label": "High Probability (≥ 0.75)",
+        "color": "#065f46"
+      },
+      {
+        "value": 0.615,
+        "label": "Decision Threshold (0.615–0.75)",
+        "color": "#10b981"
+      },
+      {
+        "value": 0.45,
+        "label": "Moderate / Transitional (0.45–0.615)",
+        "color": "#fbbf24"
+      },
+      {
+        "value": 0.25,
+        "label": "Low Probability (< 0.45)",
+        "color": "#cbd5e1"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7404.3,
+        "min": 0.0282,
+        "max": 0.9075,
+        "mean": 0.3915
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1797.7,
+          "min": 0.0318,
+          "max": 0.8927,
+          "mean": 0.3597
+        },
+        "Iloodokilani": {
+          "areaKm2": 1871.9,
+          "min": 0.0398,
+          "max": 0.9048,
+          "mean": 0.4195
+        },
+        "Keekonyokie": {
+          "areaKm2": 1037.8,
+          "min": 0.0966,
+          "max": 0.8959,
+          "mean": 0.4097
+        },
+        "Magadi": {
+          "areaKm2": 2384.1,
+          "min": 0.0282,
+          "max": 0.9075,
+          "mean": 0.3967
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "min": 0.0934,
+          "max": 0.8561,
+          "mean": 0.3057
+        }
+      }
+    }
+  },
+  {
+    "id": "stagec_vote_fraction",
+    "file": "KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif",
+    "pngPath": "/layers/stagec_vote_fraction.png",
+    "title": "Ensemble Positive Vote Fraction (Stage-C 10m)",
+    "shortTitle": "Ensemble Model Votes (10m)",
+    "category": "distribution",
+    "era": "2016–2025 (Stage-C)",
+    "resolutionLabel": "10 m (Sentinel-2 Mosaic)",
+    "description": "Fraction of deployment models (RF, XGB, HGB, MLP, etc.) voting positive for Prosopis presence (0%, 20%, 40%, 60%, 80%, 100%).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.361252,
+        35.994132
+      ],
+      [
+        -1.039995,
+        36.683146
+      ]
+    ],
+    "nativeSize": "7651 × 14616 (16 bands)",
+    "fileSizeMB": 3292.42,
+    "legend": [
+      {
+        "value": 100,
+        "label": "100% Model Agreement (1.0)",
+        "color": "#065f46"
+      },
+      {
+        "value": 80,
+        "label": "80% Model Agreement (0.8)",
+        "color": "#10b981"
+      },
+      {
+        "value": 60,
+        "label": "60% Model Agreement (0.6)",
+        "color": "#38bdf8"
+      },
+      {
+        "value": 40,
+        "label": "40% Vote Fraction (0.4)",
+        "color": "#fbbf24"
+      },
+      {
+        "value": 20,
+        "label": "20% Vote Fraction (0.2)",
+        "color": "#e2e8f0"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7404.3,
+        "classes": {
+          "0": {
+            "pct": 42.22,
+            "km2": 3126
+          },
+          "20": {
+            "pct": 24.18,
+            "km2": 1790.3
+          },
+          "40": {
+            "pct": 11.21,
+            "km2": 829.8
+          },
+          "60": {
+            "pct": 9.03,
+            "km2": 668.8
+          },
+          "80": {
+            "pct": 6.13,
+            "km2": 453.6
+          },
+          "100": {
+            "pct": 7.24,
+            "km2": 535.9
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1797.7,
+          "classes": {
+            "0": {
+              "pct": 52.16,
+              "km2": 937.7
+            },
+            "20": {
+              "pct": 24.39,
+              "km2": 438.4
+            },
+            "40": {
+              "pct": 8.59,
+              "km2": 154.4
+            },
+            "60": {
+              "pct": 6.67,
+              "km2": 120
+            },
+            "80": {
+              "pct": 4.37,
+              "km2": 78.6
+            },
+            "100": {
+              "pct": 3.81,
+              "km2": 68.6
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1871.9,
+          "classes": {
+            "0": {
+              "pct": 31.45,
+              "km2": 588.7
+            },
+            "20": {
+              "pct": 26.76,
+              "km2": 500.9
+            },
+            "40": {
+              "pct": 14.82,
+              "km2": 277.4
+            },
+            "60": {
+              "pct": 11.64,
+              "km2": 217.8
+            },
+            "80": {
+              "pct": 7.58,
+              "km2": 141.8
+            },
+            "100": {
+              "pct": 7.76,
+              "km2": 145.2
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1037.8,
+          "classes": {
+            "0": {
+              "pct": 40.12,
+              "km2": 416.4
+            },
+            "20": {
+              "pct": 27.37,
+              "km2": 284
+            },
+            "40": {
+              "pct": 9.08,
+              "km2": 94.2
+            },
+            "60": {
+              "pct": 8.43,
+              "km2": 87.5
+            },
+            "80": {
+              "pct": 6.44,
+              "km2": 66.9
+            },
+            "100": {
+              "pct": 8.56,
+              "km2": 88.8
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.1,
+          "classes": {
+            "0": {
+              "pct": 40.93,
+              "km2": 975.8
+            },
+            "20": {
+              "pct": 21.19,
+              "km2": 505.1
+            },
+            "40": {
+              "pct": 11.8,
+              "km2": 281.4
+            },
+            "60": {
+              "pct": 9.74,
+              "km2": 232.2
+            },
+            "80": {
+              "pct": 6.73,
+              "km2": 160.4
+            },
+            "100": {
+              "pct": 9.61,
+              "km2": 229.2
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 66.29,
+              "km2": 207.4
+            },
+            "20": {
+              "pct": 19.78,
+              "km2": 61.9
+            },
+            "40": {
+              "pct": 7.16,
+              "km2": 22.4
+            },
+            "60": {
+              "pct": 3.59,
+              "km2": 11.2
+            },
+            "80": {
+              "pct": 1.88,
+              "km2": 5.9
+            },
+            "100": {
+              "pct": 1.3,
+              "km2": 4.1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "stagec_applicability",
+    "file": "KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif",
+    "pngPath": "/layers/stagec_applicability.png",
+    "title": "Stage-C Area of Applicability & Uncertainty (10m)",
+    "shortTitle": "Stage-C Applicability & QA (10m)",
+    "category": "quality",
+    "era": "2016–2025 (Stage-C)",
+    "resolutionLabel": "10 m (Sentinel-2 Mosaic)",
+    "description": "Combines training domain applicability (Band 9) and high-uncertainty flag (Band 7) across the two-tile Sentinel-2 mosaic.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.361252,
+        35.994132
+      ],
+      [
+        -1.039995,
+        36.683146
+      ]
+    ],
+    "nativeSize": "7651 × 14616 (16 bands)",
+    "fileSizeMB": 3292.42,
+    "legend": [
+      {
+        "value": 2,
+        "label": "In-Domain & High Confidence (2)",
+        "color": "#0d9488"
+      },
+      {
+        "value": 1,
+        "label": "In-Domain & High Uncertainty (1)",
+        "color": "#f59e0b"
+      },
+      {
+        "value": 0,
+        "label": "Outside Training Domain (0)",
+        "color": "#64748b"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7404.3,
+        "classes": {
+          "0": {
+            "pct": 20.23,
+            "km2": 1497.9
+          },
+          "1": {
+            "pct": 10.74,
+            "km2": 795.3
+          },
+          "2": {
+            "pct": 69.03,
+            "km2": 5111.1
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1797.7,
+          "classes": {
+            "0": {
+              "pct": 27.34,
+              "km2": 491.4
+            },
+            "1": {
+              "pct": 7.43,
+              "km2": 133.6
+            },
+            "2": {
+              "pct": 65.23,
+              "km2": 1172.7
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1871.9,
+          "classes": {
+            "0": {
+              "pct": 25.59,
+              "km2": 479
+            },
+            "1": {
+              "pct": 12.66,
+              "km2": 237
+            },
+            "2": {
+              "pct": 61.75,
+              "km2": 1155.9
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1037.8,
+          "classes": {
+            "0": {
+              "pct": 12.45,
+              "km2": 129.2
+            },
+            "1": {
+              "pct": 12,
+              "km2": 124.5
+            },
+            "2": {
+              "pct": 75.56,
+              "km2": 784.1
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.1,
+          "classes": {
+            "0": {
+              "pct": 12.94,
+              "km2": 308.4
+            },
+            "1": {
+              "pct": 12.09,
+              "km2": 288.3
+            },
+            "2": {
+              "pct": 74.97,
+              "km2": 1787.5
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 28.74,
+              "km2": 89.9
+            },
+            "1": {
+              "pct": 3.8,
+              "km2": 11.9
+            },
+            "2": {
+              "pct": 67.46,
+              "km2": 211.1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ndvi_mon_10m",
+    "file": "NDVI_Trend_Mon_2016_2025_10m.tif",
+    "pngPath": "/layers/ndvi_mon_10m.png",
+    "title": "Prosopis / Woody Greening Trend (2016–2025, 10m)",
+    "shortTitle": "NDVI Trend 2016–2025 (10m)",
+    "category": "distribution",
+    "era": "2016–2025",
+    "resolutionLabel": "10 m (Sentinel-2)",
+    "description": "High-resolution (10m) vegetation greenness trend during the monitoring period. Positive trends (+1) trace persistent evergreen woody thickening and Prosopis juliflora corridors along floodplains and drainage lines.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359605,
+        35.996122
+      ],
+      [
+        -1.040698,
+        36.838922
+      ]
+    ],
+    "nativeSize": "9382 × 14682",
+    "fileSizeMB": 5.96,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Significant Greening / Woody Expansion (+1)",
+        "color": "#10b981"
+      },
+      {
+        "value": -1,
+        "label": "Significant Vegetation Decline (-1)",
+        "color": "#ef4444"
+      },
+      {
+        "value": 0,
+        "label": "Stable / No Significant Trend (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.5,
+        "classes": {
+          "0": {
+            "pct": 90.38,
+            "km2": 7176.9
+          },
+          "1": {
+            "pct": 8.72,
+            "km2": 692.4
+          },
+          "-1": {
+            "pct": 0.9,
+            "km2": 71.2
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.2,
+          "classes": {
+            "0": {
+              "pct": 85.44,
+              "km2": 1536.4
+            },
+            "1": {
+              "pct": 14,
+              "km2": 251.7
+            },
+            "-1": {
+              "pct": 0.56,
+              "km2": 10.1
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.6,
+          "classes": {
+            "0": {
+              "pct": 95.46,
+              "km2": 1852.5
+            },
+            "1": {
+              "pct": 4.19,
+              "km2": 81.4
+            },
+            "-1": {
+              "pct": 0.35,
+              "km2": 6.8
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.2,
+          "classes": {
+            "0": {
+              "pct": 90.01,
+              "km2": 1354
+            },
+            "1": {
+              "pct": 9.59,
+              "km2": 144.3
+            },
+            "-1": {
+              "pct": 0.4,
+              "km2": 6
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.7,
+          "classes": {
+            "0": {
+              "pct": 89.31,
+              "km2": 2129.8
+            },
+            "1": {
+              "pct": 8.8,
+              "km2": 209.8
+            },
+            "-1": {
+              "pct": 1.89,
+              "km2": 45.1
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.7,
+          "classes": {
+            "0": {
+              "pct": 97.3,
+              "km2": 304.3
+            },
+            "1": {
+              "pct": 1.66,
+              "km2": 5.2
+            },
+            "-1": {
+              "pct": 1.04,
+              "km2": 3.3
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ndvi_mon_30m",
+    "file": "NDVI_Trend_Mon_2016_2025.tif",
+    "pngPath": "/layers/ndvi_mon_30m.png",
+    "title": "NDVI Trend — Monitoring Era (2016–2025, 30m)",
+    "shortTitle": "NDVI Trend 2016–2025 (30m)",
+    "category": "dynamics",
+    "era": "2016–2025",
+    "resolutionLabel": "30 m (Harmonized)",
+    "description": "Harmonized 30m NDVI trend for 2016–2025 directly comparable to the 2000–2015 baseline. Positive greening expanded nearly 5× across Kajiado West.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 0.71,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Increasing Greenness / Expansion (+1)",
+        "color": "#10b981"
+      },
+      {
+        "value": -1,
+        "label": "Declining Greenness (-1)",
+        "color": "#ef4444"
+      },
+      {
+        "value": 0,
+        "label": "Stable (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 91.2,
+            "km2": 7241
+          },
+          "1": {
+            "pct": 8.03,
+            "km2": 638
+          },
+          "-1": {
+            "pct": 0.77,
+            "km2": 61.1
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 86.24,
+              "km2": 1550.8
+            },
+            "1": {
+              "pct": 13.33,
+              "km2": 239.7
+            },
+            "-1": {
+              "pct": 0.42,
+              "km2": 7.6
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 95.97,
+              "km2": 1862.4
+            },
+            "1": {
+              "pct": 3.77,
+              "km2": 73.1
+            },
+            "-1": {
+              "pct": 0.26,
+              "km2": 5
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 90.76,
+              "km2": 1365.1
+            },
+            "1": {
+              "pct": 8.91,
+              "km2": 134
+            },
+            "-1": {
+              "pct": 0.33,
+              "km2": 5
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 90.41,
+              "km2": 2155.7
+            },
+            "1": {
+              "pct": 7.89,
+              "km2": 188.1
+            },
+            "-1": {
+              "pct": 1.7,
+              "km2": 40.6
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 98.11,
+              "km2": 307
+            },
+            "1": {
+              "pct": 0.98,
+              "km2": 3.1
+            },
+            "-1": {
+              "pct": 0.91,
+              "km2": 2.8
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ndvi_base",
+    "file": "NDVI_Trend_Base_2000_2015.tif",
+    "pngPath": "/layers/ndvi_base.png",
+    "title": "NDVI Trend — Baseline Era (2000–2015, 30m)",
+    "shortTitle": "NDVI Trend 2000–2015 (30m)",
+    "category": "dynamics",
+    "era": "2000–2015",
+    "resolutionLabel": "30 m (Landsat)",
+    "description": "Historical baseline vegetation trend (2000–2015). Over 52% of all subcounty greening during this baseline era was already concentrated inside Magadi Ward (Nguruman).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 0.42,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Early Greening / Invasion Seed (+1)",
+        "color": "#10b981"
+      },
+      {
+        "value": -1,
+        "label": "Baseline Decline (-1)",
+        "color": "#ef4444"
+      },
+      {
+        "value": 0,
+        "label": "Stable (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 97.92,
+            "km2": 7775.3
+          },
+          "1": {
+            "pct": 1.74,
+            "km2": 138.1
+          },
+          "-1": {
+            "pct": 0.34,
+            "km2": 26.7
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 97.51,
+              "km2": 1753.4
+            },
+            "1": {
+              "pct": 2.23,
+              "km2": 40.1
+            },
+            "-1": {
+              "pct": 0.26,
+              "km2": 4.6
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 99.32,
+              "km2": 1927.3
+            },
+            "1": {
+              "pct": 0.59,
+              "km2": 11.4
+            },
+            "-1": {
+              "pct": 0.09,
+              "km2": 1.8
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 99.16,
+              "km2": 1491.5
+            },
+            "1": {
+              "pct": 0.76,
+              "km2": 11.5
+            },
+            "-1": {
+              "pct": 0.08,
+              "km2": 1.2
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 96.18,
+              "km2": 2293.4
+            },
+            "1": {
+              "pct": 3.05,
+              "km2": 72.8
+            },
+            "-1": {
+              "pct": 0.76,
+              "km2": 18.2
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 99,
+              "km2": 309.8
+            },
+            "1": {
+              "pct": 0.74,
+              "km2": 2.3
+            },
+            "-1": {
+              "pct": 0.26,
+              "km2": 0.8
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "agreement_ndvi_rue",
+    "file": "Agreement_NDVI_vs_RUE.tif",
+    "pngPath": "/layers/agreement_ndvi_rue.png",
+    "title": "NDVI vs. Rain-Use Efficiency (RUE) Agreement",
+    "shortTitle": "NDVI vs. RUE Agreement",
+    "category": "distribution",
+    "era": "2016–2025",
+    "resolutionLabel": "30 m",
+    "description": "Cross-tabulates NDVI and RUE trends to separate woody Prosopis invasion (+2: both increasing) from rangeland degradation (-2: both declining) and decoupled areas (-1 / +1).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 1.16,
+    "legend": [
+      {
+        "value": 2,
+        "label": "Both NDVI & RUE Increasing — Woody/Prosopis Front (+2)",
+        "color": "#059669"
+      },
+      {
+        "value": 1,
+        "label": "NDVI Gain, RUE Divergent (+1)",
+        "color": "#38bdf8"
+      },
+      {
+        "value": -1,
+        "label": "NDVI Loss, RUE Divergent (-1)",
+        "color": "#f59e0b"
+      },
+      {
+        "value": -2,
+        "label": "Both NDVI & RUE Declining — Severe Degradation (-2)",
+        "color": "#dc2626"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 440.8,
+        "classes": {
+          "1": {
+            "pct": 0.45,
+            "km2": 2
+          },
+          "2": {
+            "pct": 85.68,
+            "km2": 377.6
+          },
+          "-1": {
+            "pct": 12.46,
+            "km2": 54.9
+          },
+          "-2": {
+            "pct": 1.41,
+            "km2": 6.2
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 168.9,
+          "classes": {
+            "1": {
+              "pct": 0.11,
+              "km2": 0.2
+            },
+            "2": {
+              "pct": 95.38,
+              "km2": 161.1
+            },
+            "-1": {
+              "pct": 4.4,
+              "km2": 7.4
+            },
+            "-2": {
+              "pct": 0.11,
+              "km2": 0.2
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 57.1,
+          "classes": {
+            "1": {
+              "pct": 0.47,
+              "km2": 0.3
+            },
+            "2": {
+              "pct": 90.73,
+              "km2": 51.8
+            },
+            "-1": {
+              "pct": 8.54,
+              "km2": 4.9
+            },
+            "-2": {
+              "pct": 0.26,
+              "km2": 0.1
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 67.4,
+          "classes": {
+            "1": {
+              "pct": 0.37,
+              "km2": 0.3
+            },
+            "2": {
+              "pct": 92.2,
+              "km2": 62.2
+            },
+            "-1": {
+              "pct": 7.28,
+              "km2": 4.9
+            },
+            "-2": {
+              "pct": 0.15,
+              "km2": 0.1
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 143.7,
+          "classes": {
+            "1": {
+              "pct": 0.84,
+              "km2": 1.2
+            },
+            "2": {
+              "pct": 70.89,
+              "km2": 101.9
+            },
+            "-1": {
+              "pct": 24.56,
+              "km2": 35.3
+            },
+            "-2": {
+              "pct": 3.71,
+              "km2": 5.3
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 3.6,
+          "classes": {
+            "1": {
+              "pct": 2.46,
+              "km2": 0.1
+            },
+            "2": {
+              "pct": 19.26,
+              "km2": 0.7
+            },
+            "-1": {
+              "pct": 66.39,
+              "km2": 2.4
+            },
+            "-2": {
+              "pct": 11.89,
+              "km2": 0.4
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "rue_base",
+    "file": "RUE_Trend_Base_2000_2015.tif",
+    "pngPath": "/layers/rue_base.png",
+    "title": "Rain-Use Efficiency (RUE) Trend — Baseline (2000–2015)",
+    "shortTitle": "RUE Trend 2000–2015 (60m)",
+    "category": "dynamics",
+    "era": "2000–2015",
+    "resolutionLabel": "60 m",
+    "description": "Baseline RUE trend (2000–2015). Rangeland RUE predominantly declined (-1: 255.1 km²), while rare positive RUE (+1) clustered in Nguruman/Magadi.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.995853
+      ],
+      [
+        -1.040249,
+        36.839371
+      ]
+    ],
+    "nativeSize": "1565 × 2448",
+    "fileSizeMB": 0.14,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Increasing RUE (+1)",
+        "color": "#0ea5e9"
+      },
+      {
+        "value": -1,
+        "label": "Declining RUE (-1)",
+        "color": "#f97316"
+      },
+      {
+        "value": 0,
+        "label": "Stable (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 96.25,
+            "km2": 7642.5
+          },
+          "1": {
+            "pct": 0.53,
+            "km2": 41.9
+          },
+          "-1": {
+            "pct": 3.22,
+            "km2": 255.7
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.5,
+          "classes": {
+            "0": {
+              "pct": 94.32,
+              "km2": 1696.3
+            },
+            "1": {
+              "pct": 0.11,
+              "km2": 1.9
+            },
+            "-1": {
+              "pct": 5.57,
+              "km2": 100.2
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.7,
+          "classes": {
+            "0": {
+              "pct": 98.35,
+              "km2": 1908.7
+            },
+            "1": {
+              "pct": 0.08,
+              "km2": 1.5
+            },
+            "-1": {
+              "pct": 1.57,
+              "km2": 30.5
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1503.7,
+          "classes": {
+            "0": {
+              "pct": 97.94,
+              "km2": 1472.7
+            },
+            "1": {
+              "pct": 0.15,
+              "km2": 2.2
+            },
+            "-1": {
+              "pct": 1.91,
+              "km2": 28.8
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 95.35,
+              "km2": 2273.5
+            },
+            "1": {
+              "pct": 1.49,
+              "km2": 35.6
+            },
+            "-1": {
+              "pct": 3.16,
+              "km2": 75.3
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.8,
+          "classes": {
+            "0": {
+              "pct": 93.14,
+              "km2": 291.3
+            },
+            "1": {
+              "pct": 0.2,
+              "km2": 0.6
+            },
+            "-1": {
+              "pct": 6.66,
+              "km2": 20.8
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "rue_mon_10m",
+    "file": "RUE_Trend_Mon_2016_2025_10m.tif",
+    "pngPath": "/layers/rue_mon_10m.png",
+    "title": "Rain-Use Efficiency (RUE) Trend — Monitoring (2016–2025, 10m)",
+    "shortTitle": "RUE Trend 2016–2025 (10m)",
+    "category": "dynamics",
+    "era": "2016–2025",
+    "resolutionLabel": "10 m",
+    "description": "High-resolution RUE trend (2016–2025). Extensive positive RUE (+1, 20.9% of subcounty) reflects deep-rooted woody canopies decoupling greenness from seasonal rainfall.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359605,
+        35.996122
+      ],
+      [
+        -1.040698,
+        36.838922
+      ]
+    ],
+    "nativeSize": "9382 × 14682",
+    "fileSizeMB": 9.77,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Positive RUE / Rainfall Decoupling (+1)",
+        "color": "#0ea5e9"
+      },
+      {
+        "value": -1,
+        "label": "Declining RUE (-1)",
+        "color": "#f97316"
+      },
+      {
+        "value": 0,
+        "label": "Stable (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.5,
+        "classes": {
+          "0": {
+            "pct": 79.02,
+            "km2": 6274.8
+          },
+          "1": {
+            "pct": 20.84,
+            "km2": 1654.5
+          },
+          "-1": {
+            "pct": 0.14,
+            "km2": 11.2
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.2,
+          "classes": {
+            "0": {
+              "pct": 74.25,
+              "km2": 1335.3
+            },
+            "1": {
+              "pct": 25.69,
+              "km2": 461.9
+            },
+            "-1": {
+              "pct": 0.06,
+              "km2": 1
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.6,
+          "classes": {
+            "0": {
+              "pct": 71.89,
+              "km2": 1395
+            },
+            "1": {
+              "pct": 28.07,
+              "km2": 544.8
+            },
+            "-1": {
+              "pct": 0.04,
+              "km2": 0.8
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.2,
+          "classes": {
+            "0": {
+              "pct": 79.69,
+              "km2": 1198.7
+            },
+            "1": {
+              "pct": 20.26,
+              "km2": 304.7
+            },
+            "-1": {
+              "pct": 0.06,
+              "km2": 0.9
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.7,
+          "classes": {
+            "0": {
+              "pct": 86.03,
+              "km2": 2051.6
+            },
+            "1": {
+              "pct": 13.64,
+              "km2": 325.2
+            },
+            "-1": {
+              "pct": 0.33,
+              "km2": 7.9
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.7,
+          "classes": {
+            "0": {
+              "pct": 94.1,
+              "km2": 294.2
+            },
+            "1": {
+              "pct": 5.73,
+              "km2": 17.9
+            },
+            "-1": {
+              "pct": 0.18,
+              "km2": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "rue_mon_60m",
+    "file": "RUE_Trend_Mon_2016_2025.tif",
+    "pngPath": "/layers/rue_mon_60m.png",
+    "title": "Rain-Use Efficiency (RUE) Trend — Monitoring (2016–2025, 60m)",
+    "shortTitle": "RUE Trend 2016–2025 (60m)",
+    "category": "dynamics",
+    "era": "2016–2025",
+    "resolutionLabel": "60 m",
+    "description": "Monitoring era RUE trend at 60m resolution for direct comparison against the 2000–2015 RUE baseline.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.995853
+      ],
+      [
+        -1.040249,
+        36.839371
+      ]
+    ],
+    "nativeSize": "1565 × 2448",
+    "fileSizeMB": 0.31,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Positive RUE (+1)",
+        "color": "#0ea5e9"
+      },
+      {
+        "value": -1,
+        "label": "Declining RUE (-1)",
+        "color": "#f97316"
+      },
+      {
+        "value": 0,
+        "label": "Stable (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 79.82,
+            "km2": 6337.9
+          },
+          "1": {
+            "pct": 20.08,
+            "km2": 1594.3
+          },
+          "-1": {
+            "pct": 0.1,
+            "km2": 7.9
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.5,
+          "classes": {
+            "0": {
+              "pct": 74.6,
+              "km2": 1341.7
+            },
+            "1": {
+              "pct": 25.38,
+              "km2": 456.5
+            },
+            "-1": {
+              "pct": 0.02,
+              "km2": 0.3
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.7,
+          "classes": {
+            "0": {
+              "pct": 72.16,
+              "km2": 1400.5
+            },
+            "1": {
+              "pct": 27.82,
+              "km2": 539.9
+            },
+            "-1": {
+              "pct": 0.02,
+              "km2": 0.4
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1503.7,
+          "classes": {
+            "0": {
+              "pct": 80.35,
+              "km2": 1208.2
+            },
+            "1": {
+              "pct": 19.63,
+              "km2": 295.1
+            },
+            "-1": {
+              "pct": 0.02,
+              "km2": 0.3
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 87.51,
+              "km2": 2086.5
+            },
+            "1": {
+              "pct": 12.22,
+              "km2": 291.5
+            },
+            "-1": {
+              "pct": 0.27,
+              "km2": 6.4
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.8,
+          "classes": {
+            "0": {
+              "pct": 96.22,
+              "km2": 301
+            },
+            "1": {
+              "pct": 3.62,
+              "km2": 11.3
+            },
+            "-1": {
+              "pct": 0.16,
+              "km2": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "lcc_deg_2000_2015",
+    "file": "KajiadoWest_LCC_Degradation_2000_2015.tif",
+    "pngPath": "/layers/lcc_deg_2000_2015.png",
+    "title": "Land Cover Degradation (2000–2015)",
+    "shortTitle": "LCC Degradation 2000–2015",
+    "category": "dynamics",
+    "era": "2000–2015",
+    "resolutionLabel": "30 m",
+    "description": "Baseline land-cover change & degradation surface (2000–2015).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 1.18,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Positive Cover Gain (+1)",
+        "color": "#22c55e"
+      },
+      {
+        "value": -1,
+        "label": "Degradation / Cover Loss (-1)",
+        "color": "#dc2626"
+      },
+      {
+        "value": 0,
+        "label": "Unchanged (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 90.13,
+            "km2": 7156.2
+          },
+          "1": {
+            "pct": 3.65,
+            "km2": 289.6
+          },
+          "-1": {
+            "pct": 6.23,
+            "km2": 494.4
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 91.08,
+              "km2": 1637.7
+            },
+            "1": {
+              "pct": 3.99,
+              "km2": 71.7
+            },
+            "-1": {
+              "pct": 4.93,
+              "km2": 88.7
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 92.04,
+              "km2": 1786
+            },
+            "1": {
+              "pct": 2.23,
+              "km2": 43.2
+            },
+            "-1": {
+              "pct": 5.74,
+              "km2": 111.3
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 91.54,
+              "km2": 1376.8
+            },
+            "1": {
+              "pct": 2.43,
+              "km2": 36.6
+            },
+            "-1": {
+              "pct": 6.03,
+              "km2": 90.8
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 87.11,
+              "km2": 2077.1
+            },
+            "1": {
+              "pct": 5.28,
+              "km2": 125.8
+            },
+            "-1": {
+              "pct": 7.61,
+              "km2": 181.5
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 89,
+              "km2": 278.5
+            },
+            "1": {
+              "pct": 3.94,
+              "km2": 12.3
+            },
+            "-1": {
+              "pct": 7.06,
+              "km2": 22.1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "deg_2015_2022",
+    "file": "KajiadoWest_Degradation_2015_2022.tif",
+    "pngPath": "/layers/deg_2015_2022.png",
+    "title": "Rangeland Degradation (2015–2022)",
+    "shortTitle": "Degradation 2015–2022",
+    "category": "dynamics",
+    "era": "2015–2022",
+    "resolutionLabel": "30 m",
+    "description": "Recent degradation surface (2015–2022). Degradation intensified in Magadi Ward from 7.64% (2000–2015) to 11.27% (2015–2022).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 1.49,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Woody / Canopy Gain (+1)",
+        "color": "#22c55e"
+      },
+      {
+        "value": -1,
+        "label": "Rangeland Degradation (-1)",
+        "color": "#dc2626"
+      },
+      {
+        "value": 0,
+        "label": "Unchanged (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 85.26,
+            "km2": 6769.4
+          },
+          "1": {
+            "pct": 6.1,
+            "km2": 484.6
+          },
+          "-1": {
+            "pct": 8.64,
+            "km2": 686.1
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 90.22,
+              "km2": 1622.2
+            },
+            "1": {
+              "pct": 5.33,
+              "km2": 95.8
+            },
+            "-1": {
+              "pct": 4.46,
+              "km2": 80.1
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 81.6,
+              "km2": 1583.4
+            },
+            "1": {
+              "pct": 7.59,
+              "km2": 147.3
+            },
+            "-1": {
+              "pct": 10.81,
+              "km2": 209.7
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 87.37,
+              "km2": 1314.2
+            },
+            "1": {
+              "pct": 5.08,
+              "km2": 76.3
+            },
+            "-1": {
+              "pct": 7.55,
+              "km2": 113.6
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 82.71,
+              "km2": 1972.1
+            },
+            "1": {
+              "pct": 6.03,
+              "km2": 143.8
+            },
+            "-1": {
+              "pct": 11.26,
+              "km2": 268.6
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 88.69,
+              "km2": 277.6
+            },
+            "1": {
+              "pct": 6.83,
+              "km2": 21.4
+            },
+            "-1": {
+              "pct": 4.48,
+              "km2": 14
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "hotspots",
+    "file": "Hotspots_NDVI_and_RUE_decline.tif",
+    "pngPath": "/layers/hotspots.png",
+    "title": "Concurrent NDVI & RUE Decline Hotspots",
+    "shortTitle": "Dual-Decline Hotspots",
+    "category": "distribution",
+    "era": "2016–2025",
+    "resolutionLabel": "30 m",
+    "description": "Critical degradation hotspots where both NDVI and RUE decline simultaneously. 93% of all subcounty hotspots (4.0 of 4.3 km²) lie in Magadi Ward.",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 0.11,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Dual-Decline Hotspot (1)",
+        "color": "#e11d48"
+      },
+      {
+        "value": 0,
+        "label": "Non-Hotspot (0)",
+        "color": "transparent"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 99.95,
+            "km2": 7936
+          },
+          "1": {
+            "pct": 0.05,
+            "km2": 4.1
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 100,
+              "km2": 1798
+            },
+            "1": {
+              "pct": 0,
+              "km2": 0.1
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 100,
+              "km2": 1940.4
+            },
+            "1": {
+              "pct": 0,
+              "km2": 0
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 100,
+              "km2": 1504.1
+            },
+            "1": {
+              "pct": 0,
+              "km2": 0
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 99.84,
+              "km2": 2380.6
+            },
+            "1": {
+              "pct": 0.16,
+              "km2": 3.9
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 99.95,
+              "km2": 312.8
+            },
+            "1": {
+              "pct": 0.05,
+              "km2": 0.1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ecoclusters",
+    "file": "EcoClusters_2000_2015.tif",
+    "pngPath": "/layers/ecoclusters.png",
+    "title": "Baseline Ecological Clusters (2000–2015)",
+    "shortTitle": "EcoClusters 2000–2015",
+    "category": "distribution",
+    "era": "2000–2015",
+    "resolutionLabel": "200 m",
+    "description": "Five ecological baseline clusters stratifying Kajiado West from arid Magadi Rift floor (Cluster 0) and riparian/floodplain corridors (Cluster 2) to upland escarpment woodlands (Cluster 4).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.360773,
+        35.995493
+      ],
+      [
+        -1.040249,
+        36.83991
+      ]
+    ],
+    "nativeSize": "470 × 735",
+    "fileSizeMB": 0.07,
+    "legend": [
+      {
+        "value": 0,
+        "label": "Cluster 0 — Arid Rift Basin & Bare Flats",
+        "color": "#d97706"
+      },
+      {
+        "value": 1,
+        "label": "Cluster 1 — Semi-Arid Open Shrubland",
+        "color": "#eab308"
+      },
+      {
+        "value": 2,
+        "label": "Cluster 2 — Riparian & Floodplain Zone",
+        "color": "#06b6d4"
+      },
+      {
+        "value": 3,
+        "label": "Cluster 3 — Savanna Grazing Plains",
+        "color": "#84cc16"
+      },
+      {
+        "value": 4,
+        "label": "Cluster 4 — Escarpment & Upland Woodland",
+        "color": "#15803d"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7939.9,
+        "classes": {
+          "0": {
+            "pct": 15.47,
+            "km2": 1227.9
+          },
+          "1": {
+            "pct": 23.52,
+            "km2": 1867.7
+          },
+          "2": {
+            "pct": 2.07,
+            "km2": 164
+          },
+          "3": {
+            "pct": 31.64,
+            "km2": 2512
+          },
+          "4": {
+            "pct": 27.31,
+            "km2": 2168.2
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1799,
+          "classes": {
+            "0": {
+              "pct": 10.48,
+              "km2": 188.5
+            },
+            "1": {
+              "pct": 15.42,
+              "km2": 277.3
+            },
+            "2": {
+              "pct": 2.79,
+              "km2": 50.3
+            },
+            "3": {
+              "pct": 35.69,
+              "km2": 642.1
+            },
+            "4": {
+              "pct": 35.62,
+              "km2": 640.7
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1941,
+          "classes": {
+            "0": {
+              "pct": 2.93,
+              "km2": 56.9
+            },
+            "1": {
+              "pct": 35.18,
+              "km2": 682.9
+            },
+            "2": {
+              "pct": 0.02,
+              "km2": 0.3
+            },
+            "3": {
+              "pct": 39.33,
+              "km2": 763.4
+            },
+            "4": {
+              "pct": 22.54,
+              "km2": 437.4
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1503.9,
+          "classes": {
+            "0": {
+              "pct": 6.99,
+              "km2": 105.1
+            },
+            "1": {
+              "pct": 34.58,
+              "km2": 520.1
+            },
+            "2": {
+              "pct": 1.74,
+              "km2": 26.1
+            },
+            "3": {
+              "pct": 38.69,
+              "km2": 581.9
+            },
+            "4": {
+              "pct": 18,
+              "km2": 270.8
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2383.8,
+          "classes": {
+            "0": {
+              "pct": 35.99,
+              "km2": 857.9
+            },
+            "1": {
+              "pct": 13.72,
+              "km2": 327.1
+            },
+            "2": {
+              "pct": 3.57,
+              "km2": 85
+            },
+            "3": {
+              "pct": 16.39,
+              "km2": 390.7
+            },
+            "4": {
+              "pct": 30.33,
+              "km2": 723
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.2,
+          "classes": {
+            "0": {
+              "pct": 6.25,
+              "km2": 19.5
+            },
+            "1": {
+              "pct": 19.32,
+              "km2": 60.3
+            },
+            "2": {
+              "pct": 0.73,
+              "km2": 2.3
+            },
+            "3": {
+              "pct": 42.88,
+              "km2": 133.9
+            },
+            "4": {
+              "pct": 30.82,
+              "km2": 96.2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ndvi_step_2016",
+    "file": "NDVI_Step_2016.tif",
+    "pngPath": "/layers/ndvi_step_2016.png",
+    "title": "2016 NDVI Breakpoint Step Change",
+    "shortTitle": "NDVI Step Change (2016)",
+    "category": "dynamics",
+    "era": "2016",
+    "resolutionLabel": "30 m",
+    "description": "Magnitude of abrupt NDVI shift at the 2016 sensor/regime transition (-0.75 to +0.51). Positive values indicate sharp canopy thickening.",
+    "type": "continuous",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 64.81,
+    "legend": [
+      {
+        "value": 0.35,
+        "label": "Strong Positive Step (+0.35 to +0.51)",
+        "color": "#059669"
+      },
+      {
+        "value": 0.1,
+        "label": "Moderate Increase (+0.05 to +0.35)",
+        "color": "#6ee7b7"
+      },
+      {
+        "value": 0,
+        "label": "Near-Zero Shift (-0.05 to +0.05)",
+        "color": "#f1f5f9"
+      },
+      {
+        "value": -0.35,
+        "label": "Negative Step (-0.75 to -0.05)",
+        "color": "#dc2626"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "min": -0.7549,
+        "max": 0.5186,
+        "mean": -0.0023
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "min": -0.4601,
+          "max": 0.4601,
+          "mean": -0.0308
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "min": -0.7549,
+          "max": 0.5186,
+          "mean": 0.0225
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "min": -0.439,
+          "max": 0.4815,
+          "mean": -0.0107
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "min": -0.5599,
+          "max": 0.489,
+          "mean": -0.0009
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "min": -0.4439,
+          "max": 0.3629,
+          "mean": 0.0377
+        }
+      }
+    }
+  },
+  {
+    "id": "agreement_10m_60m",
+    "file": "Agreement_NDVI_10m_vs_60m.tif",
+    "pngPath": "/layers/agreement_10m_60m.png",
+    "title": "Multi-Scale Agreement (10m vs. 60m)",
+    "shortTitle": "Scale Agreement (10m vs 60m)",
+    "category": "quality",
+    "era": "2016–2025",
+    "resolutionLabel": "30 m",
+    "description": "Spatial consistency between 10m Sentinel-2 and 60m trend detections (95.4% agreement across Kajiado West).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 0.65,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Cross-Scale Agreement (1)",
+        "color": "#2563eb"
+      },
+      {
+        "value": 0,
+        "label": "Scale Divergence (0)",
+        "color": "#f97316"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 4.58,
+            "km2": 363.8
+          },
+          "1": {
+            "pct": 95.42,
+            "km2": 7576.3
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 6.07,
+              "km2": 109.1
+            },
+            "1": {
+              "pct": 93.93,
+              "km2": 1689
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 2.37,
+              "km2": 45.9
+            },
+            "1": {
+              "pct": 97.63,
+              "km2": 1894.5
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 5.1,
+              "km2": 76.7
+            },
+            "1": {
+              "pct": 94.9,
+              "km2": 1427.5
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 5.29,
+              "km2": 126.1
+            },
+            "1": {
+              "pct": 94.71,
+              "km2": 2258.3
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 1.91,
+              "km2": 6
+            },
+            "1": {
+              "pct": 98.09,
+              "km2": 307
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "reliability_mask",
+    "file": "ReliabilityMask.tif",
+    "pngPath": "/layers/reliability_mask.png",
+    "title": "Pixel Reliability Mask",
+    "shortTitle": "Reliability Mask",
+    "category": "quality",
+    "era": "2000–2025",
+    "resolutionLabel": "30 m",
+    "description": "Quality assurance mask highlighting observations with sufficient cloud-free time-series coverage (80.2% reliable in Kajiado West).",
+    "type": "categorical",
+    "bounds": [
+      [
+        -2.359695,
+        35.996122
+      ],
+      [
+        -1.040519,
+        36.839101
+      ]
+    ],
+    "nativeSize": "3128 × 4895",
+    "fileSizeMB": 1.14,
+    "legend": [
+      {
+        "value": 1,
+        "label": "Reliable Time Series (1)",
+        "color": "#0d9488"
+      },
+      {
+        "value": 0,
+        "label": "Masked / Low Confidence (0)",
+        "color": "#94a3b8"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7940.1,
+        "classes": {
+          "0": {
+            "pct": 19.83,
+            "km2": 1574.8
+          },
+          "1": {
+            "pct": 80.17,
+            "km2": 6365.3
+          }
+        }
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.1,
+          "classes": {
+            "0": {
+              "pct": 24.99,
+              "km2": 449.3
+            },
+            "1": {
+              "pct": 75.01,
+              "km2": 1348.8
+            }
+          }
+        },
+        "Iloodokilani": {
+          "areaKm2": 1940.5,
+          "classes": {
+            "0": {
+              "pct": 20.91,
+              "km2": 405.8
+            },
+            "1": {
+              "pct": 79.09,
+              "km2": 1534.7
+            }
+          }
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.1,
+          "classes": {
+            "0": {
+              "pct": 14.04,
+              "km2": 211.2
+            },
+            "1": {
+              "pct": 85.96,
+              "km2": 1292.9
+            }
+          }
+        },
+        "Magadi": {
+          "areaKm2": 2384.4,
+          "classes": {
+            "0": {
+              "pct": 17.79,
+              "km2": 424.2
+            },
+            "1": {
+              "pct": 82.21,
+              "km2": 1960.2
+            }
+          }
+        },
+        "Mosiro": {
+          "areaKm2": 312.9,
+          "classes": {
+            "0": {
+              "pct": 26.93,
+              "km2": 84.3
+            },
+            "1": {
+              "pct": 73.07,
+              "km2": 228.7
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "residual_bias",
+    "file": "ResidualBias_MODIS_mean_2016_2025.tif",
+    "pngPath": "/layers/residual_bias.png",
+    "title": "MODIS Mean Residual Bias (2016–2025)",
+    "shortTitle": "MODIS Residual Bias",
+    "category": "quality",
+    "era": "2016–2025",
+    "resolutionLabel": "250 m",
+    "description": "Mean residual difference between harmonized sensors and MODIS reference (range -0.36 to +0.27, mean -0.064).",
+    "type": "continuous",
+    "bounds": [
+      [
+        -2.360323,
+        35.995493
+      ],
+      [
+        -1.0398,
+        36.83991
+      ]
+    ],
+    "nativeSize": "376 × 588",
+    "fileSizeMB": 0.83,
+    "legend": [
+      {
+        "value": 0.25,
+        "label": "Positive Bias (+0.05 to +0.27)",
+        "color": "#0d9488"
+      },
+      {
+        "value": 0,
+        "label": "Near-Zero Bias (-0.05 to +0.05)",
+        "color": "#fef3c7"
+      },
+      {
+        "value": -0.35,
+        "label": "Negative Bias (-0.36 to -0.05)",
+        "color": "#be123c"
+      }
+    ],
+    "stats": {
+      "kajiadoWest": {
+        "areaKm2": 7941,
+        "min": -0.3594,
+        "max": 0.2688,
+        "mean": -0.0646
+      },
+      "wards": {
+        "Ewuaso Oonkidong'I": {
+          "areaKm2": 1798.5,
+          "min": -0.2742,
+          "max": 0.1962,
+          "mean": -0.0699
+        },
+        "Iloodokilani": {
+          "areaKm2": 1939.9,
+          "min": -0.3594,
+          "max": 0.1357,
+          "mean": -0.0664
+        },
+        "Keekonyokie": {
+          "areaKm2": 1504.8,
+          "min": -0.2191,
+          "max": 0.1034,
+          "mean": -0.0678
+        },
+        "Magadi": {
+          "areaKm2": 2385.2,
+          "min": -0.3414,
+          "max": 0.2688,
+          "mean": -0.0565
+        },
+        "Mosiro": {
+          "areaKm2": 312.7,
+          "min": -0.25,
+          "max": 0.1055,
+          "mean": -0.0682
+        }
+      }
+    }
+  }
+]
