@@ -315,7 +315,7 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
                   <td><span className="badge badge-amber">{s.level}</span></td>
                   <td className="font-mono">{s.featureCount}</td>
                   <td className="font-mono">{s.crs}</td>
-                  <td className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
+                  <td className="font-mono" style={{ fontSize: '0.73rem', color: 'var(--ink-muted)', maxWidth: 220, wordBreak: 'break-all' }}>
                     {s.relativeDir}\{s.baseName}.shp
                   </td>
                   <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>

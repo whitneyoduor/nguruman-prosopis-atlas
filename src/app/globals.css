@@ -127,8 +127,9 @@ h1, h2, h3, .font-serif {
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 500;
-  padding: 7px 12px;
+  padding: 7px 11px;
   border-radius: 3px;
+  white-space: nowrap;
   transition: color 0.12s, background 0.12s;
 }
 
@@ -574,8 +575,8 @@ h1, h2, h3, .font-serif {
 
 .map-coords-float {
   position: absolute;
-  bottom: 14px;
-  right: 14px;
+  bottom: 42px;
+  right: 12px;
   z-index: 600;
   background: rgba(16, 42, 30, 0.92);
   color: #e2e8f0;
@@ -768,13 +769,15 @@ h1, h2, h3, .font-serif {
     height: 540px;
     min-height: 540px;
   }
+  .nav-links {
+    display: none;
+  }
 }
 
 @media (max-width: 640px) {
   .kpi-strip {
     grid-template-columns: 1fr;
   }
-  .nav-links,
   .masthead-strip {
     display: none;
   }
