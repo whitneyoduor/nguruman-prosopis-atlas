@@ -295,36 +295,38 @@ export default function InvasionDynamicsMap({ layers }: Props) {
         {mode === 'swipe' && (
           <>
             <div
+              className="font-mono"
               style={{
                 position: 'absolute',
-                top: 14,
-                left: 56,
+                top: 12,
+                left: 54,
                 zIndex: 650,
-                background: 'rgba(14,36,29,0.9)',
-                color: '#fff',
-                padding: '6px 12px',
-                borderRadius: 8,
-                fontSize: '0.8rem',
+                background: 'rgba(20, 26, 23, 0.92)',
+                color: '#f8fafc',
+                padding: '5px 10px',
+                borderRadius: 2,
+                fontSize: '0.74rem',
                 fontWeight: 600,
               }}
             >
-              Left: {cfg.leftLabel}
+              LEFT · {cfg.leftLabel}
             </div>
             <div
+              className="font-mono"
               style={{
                 position: 'absolute',
-                top: 14,
-                right: 16,
+                top: 12,
+                right: 14,
                 zIndex: 650,
-                background: 'rgba(5,150,105,0.92)',
-                color: '#fff',
-                padding: '6px 12px',
-                borderRadius: 8,
-                fontSize: '0.8rem',
+                background: 'rgba(16, 42, 30, 0.94)',
+                color: '#f8fafc',
+                padding: '5px 10px',
+                borderRadius: 2,
+                fontSize: '0.74rem',
                 fontWeight: 600,
               }}
             >
-              Right: {cfg.rightLabel}
+              RIGHT · {cfg.rightLabel}
             </div>
 
             {/* Interactive Hit Zone for Divider */}
@@ -381,39 +383,39 @@ export default function InvasionDynamicsMap({ layers }: Props) {
       {/* Quantitative Before -> After Strip for Magadi Ward */}
       {leftMag && rightMag && (
         <div className="grid-3">
-          <div className="card" style={{ padding: 18 }}>
-            <div style={{ fontSize: '0.76rem', fontWeight: 700, textTransform: 'uppercase', color: 'var(--text-muted)' }}>
+          <div className="card" style={{ padding: 16 }}>
+            <div className="font-mono" style={{ fontSize: '0.71rem', fontWeight: 600, textTransform: 'uppercase', color: 'var(--ink-muted)' }}>
               {cfg.leftLabel} · Magadi Ward
             </div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 700, marginTop: 6, color: 'var(--text-primary)' }}>
+            <div className="font-serif tabular" style={{ fontSize: '1.45rem', fontWeight: 700, marginTop: 6, color: 'var(--ink-primary)' }}>
               {trajectory === 'degradation'
                 ? `${leftMag.classes['-1']?.km2 ?? 0} km² (${leftMag.classes['-1']?.pct ?? 0}%)`
                 : `${leftMag.classes['1']?.km2 ?? 0} km² (${leftMag.classes['1']?.pct ?? 0}%)`}
             </div>
-            <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: 4 }}>
-              {trajectory === 'degradation' ? 'Degraded area (-1)' : 'Positive trend (+1) extent'}
+            <div style={{ fontSize: '0.8rem', color: 'var(--ink-secondary)', marginTop: 4 }}>
+              {trajectory === 'degradation' ? 'Baseline degraded area (-1)' : 'Baseline positive trend (+1) extent'}
             </div>
           </div>
 
-          <div className="card" style={{ padding: 18, borderColor: 'var(--accent-emerald)' }}>
-            <div style={{ fontSize: '0.76rem', fontWeight: 700, textTransform: 'uppercase', color: 'var(--accent-emerald)' }}>
+          <div className="card" style={{ padding: 16, borderTop: '3px solid var(--forest-700)' }}>
+            <div className="font-mono" style={{ fontSize: '0.71rem', fontWeight: 600, textTransform: 'uppercase', color: 'var(--forest-700)' }}>
               {cfg.rightLabel} · Magadi Ward
             </div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 700, marginTop: 6, color: 'var(--text-primary)' }}>
+            <div className="font-serif tabular" style={{ fontSize: '1.45rem', fontWeight: 700, marginTop: 6, color: 'var(--ink-primary)' }}>
               {trajectory === 'degradation'
                 ? `${rightMag.classes['-1']?.km2 ?? 0} km² (${rightMag.classes['-1']?.pct ?? 0}%)`
                 : `${rightMag.classes['1']?.km2 ?? 0} km² (${rightMag.classes['1']?.pct ?? 0}%)`}
             </div>
-            <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: 4 }}>
-              {trajectory === 'degradation' ? 'Recent degraded area (-1)' : 'Recent positive trend (+1) extent'}
+            <div style={{ fontSize: '0.8rem', color: 'var(--ink-secondary)', marginTop: 4 }}>
+              {trajectory === 'degradation' ? 'Monitoring degraded area (-1)' : 'Monitoring positive trend (+1) extent'}
             </div>
           </div>
 
-          <div className="card" style={{ padding: 18, background: '#0e241d', color: '#f8fafc' }}>
-            <div style={{ fontSize: '0.76rem', fontWeight: 700, textTransform: 'uppercase', color: '#6ee7b7' }}>
-              Temporal Expansion Factor
+          <div className="card" style={{ padding: 16, background: 'var(--forest-900)', color: '#f8fafc', borderColor: 'var(--forest-900)' }}>
+            <div className="font-mono" style={{ fontSize: '0.71rem', fontWeight: 600, textTransform: 'uppercase', color: '#b7d4c4' }}>
+              Relative Expansion Factor
             </div>
-            <div style={{ fontSize: '1.5rem', fontWeight: 700, marginTop: 6, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <div className="font-serif tabular" style={{ fontSize: '1.45rem', fontWeight: 700, marginTop: 6, display: 'flex', alignItems: 'center', gap: 8 }}>
               {(() => {
                 const key = trajectory === 'degradation' ? '-1' : '1';
                 const a = leftMag.classes[key]?.km2 || 0;
@@ -422,16 +424,16 @@ export default function InvasionDynamicsMap({ layers }: Props) {
                 return (
                   <>
                     <span>{ratio}×</span>
-                    <ArrowRight size={18} color="#6ee7b7" />
-                    <span style={{ fontSize: '1rem', fontWeight: 500, color: '#cbd5e1' }}>
+                    <ArrowRight size={17} color="#b7d4c4" />
+                    <span className="font-mono" style={{ fontSize: '0.95rem', fontWeight: 500, color: '#dce8e1' }}>
                       +{(b - a).toFixed(1)} km²
                     </span>
                   </>
                 );
               })()}
             </div>
-            <div style={{ fontSize: '0.82rem', color: '#a7f3d0', marginTop: 4 }}>
-              Net spatial change inside Magadi / Nguruman
+            <div style={{ fontSize: '0.8rem', color: '#b7d4c4', marginTop: 4 }}>
+              Net spatial change inside Magadi Ward
             </div>
           </div>
         </div>

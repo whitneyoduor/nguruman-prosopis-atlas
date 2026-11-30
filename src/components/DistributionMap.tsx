@@ -270,15 +270,15 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
               onClick={() => onSelectLayer(layer.id)}
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                <span style={{ fontWeight: 600, fontSize: '0.84rem', color: 'var(--text-primary)' }}>
+                <span style={{ fontWeight: 600, fontSize: '0.82rem', color: 'var(--ink-primary)' }}>
                   {layer.shortTitle}
                 </span>
-                <span className="badge badge-slate" style={{ fontSize: '0.7rem' }}>
+                <span className="badge badge-slate" style={{ fontSize: '0.68rem' }}>
                   {layer.resolutionLabel.split(' ')[0]} {layer.resolutionLabel.split(' ')[1] || ''}
                 </span>
               </div>
-              <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: 3 }}>
-                Era: {layer.era} · {layer.fileSizeMB} MB GeoTIFF
+              <div className="font-mono" style={{ fontSize: '0.7rem', color: 'var(--ink-muted)', marginTop: 3 }}>
+                {layer.era} · {layer.fileSizeMB} MB
               </div>
             </button>
           ))}
@@ -286,8 +286,8 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
 
         {/* Opacity & Quick Download */}
         {activeLayer && (
-          <div style={{ borderTop: '1px solid var(--border-light)', paddingTop: 14 }}>
-            <label style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', fontWeight: 600, marginBottom: 6 }}>
+          <div style={{ borderTop: '1px solid var(--border-hairline)', paddingTop: 14 }}>
+            <label style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', fontWeight: 600, marginBottom: 6 }}>
               <span>Layer Opacity</span>
               <span className="font-mono">{Math.round(opacity * 100)}%</span>
             </label>
@@ -297,24 +297,24 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
               max={100}
               value={Math.round(opacity * 100)}
               onChange={(e) => setOpacity(Number(e.target.value) / 100)}
-              style={{ width: '100%', accentColor: '#059669' }}
+              style={{ width: '100%', accentColor: '#102a1e' }}
             />
 
-            <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', margin: '10px 0 12px', lineHeight: 1.5 }}>
+            <p style={{ fontSize: '0.79rem', color: 'var(--ink-secondary)', margin: '10px 0 12px', lineHeight: 1.5 }}>
               {activeLayer.description}
             </p>
 
             {/* Focused Ward Statistics Box */}
-            <div style={{ background: 'var(--bg-page)', border: '1px solid var(--border-light)', borderRadius: 10, padding: '10px 12px', marginBottom: 12 }}>
+            <div style={{ background: 'var(--bg-page)', border: '1px solid var(--border-hairline)', borderRadius: 2, padding: '10px 12px', marginBottom: 12 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
-                <span style={{ fontSize: '0.74rem', fontWeight: 700, textTransform: 'uppercase', color: 'var(--accent-emerald)' }}>
-                  Ward Readout: {focusedWard}
+                <span className="font-mono" style={{ fontSize: '0.7rem', fontWeight: 600, textTransform: 'uppercase', color: 'var(--forest-700)' }}>
+                  Ward: {focusedWard}
                 </span>
                 <select
                   aria-label="Select Ward"
                   value={focusedWard}
                   onChange={(e) => setFocusedWard(e.target.value)}
-                  style={{ fontSize: '0.74rem', padding: '2px 6px', borderRadius: 6, border: '1px solid var(--border-strong)' }}
+                  style={{ fontSize: '0.73rem', padding: '2px 6px', borderRadius: 2, border: '1px solid var(--border-strong)', background: '#fff' }}
                 >
                   {Object.keys(activeLayer.stats.wards).map((w) => (
                     <option key={w} value={w}>{w}</option>
@@ -323,25 +323,25 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
               </div>
 
               {wardStat && activeLayer.type === 'categorical' && (
-                <div style={{ display: 'grid', gap: 4, fontSize: '0.78rem' }}>
+                <div style={{ display: 'grid', gap: 4, fontSize: '0.76rem' }}>
                   {activeLayer.legend
                     .filter((item) => (wardStat as CategoricalStat).classes[String(item.value)])
                     .map((item) => {
                       const cls = (wardStat as CategoricalStat).classes[String(item.value)];
                       return (
                         <div key={item.value} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-                          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'var(--text-secondary)' }}>
+                          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'var(--ink-secondary)' }}>
                             <span
                               style={{
                                 width: 10,
                                 height: 10,
-                                borderRadius: 2,
+                                borderRadius: 1,
                                 background: item.color === 'transparent' ? '#e2e8f0' : item.color,
-                                border: '1px solid rgba(0,0,0,0.15)',
+                                border: '1px solid rgba(0,0,0,0.18)',
                                 flexShrink: 0,
                               }}
                             />
-                            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: 165 }}>
+                            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: 160 }}>
                               {item.label.split('(')[0].trim()}
                             </span>
                           </span>
@@ -355,7 +355,7 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
               )}
 
               {wardStat && activeLayer.type === 'continuous' && (
-                <div className="font-mono" style={{ fontSize: '0.78rem', display: 'flex', justifyContent: 'space-between' }}>
+                <div className="font-mono" style={{ fontSize: '0.76rem', display: 'flex', justifyContent: 'space-between' }}>
                   <span>Min: {(wardStat as ContinuousStat).min}</span>
                   <span>Mean: {(wardStat as ContinuousStat).mean}</span>
                   <span>Max: {(wardStat as ContinuousStat).max}</span>
@@ -368,7 +368,7 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
               className="btn-dl btn-dl-primary"
               style={{ width: '100%', justifyContent: 'center' }}
             >
-              <Download size={15} /> Download Active GeoTIFF ({activeLayer.fileSizeMB} MB)
+              <Download size={14} /> Download GeoTIFF ({activeLayer.fileSizeMB} MB)
             </a>
           </div>
         )}
@@ -430,23 +430,23 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
         {/* Floating Legend */}
         {activeLayer && (
           <div className="map-legend-float">
-            <div style={{ fontWeight: 700, fontSize: '0.82rem', marginBottom: 6, color: 'var(--text-primary)' }}>
+            <div style={{ fontWeight: 700, fontSize: '0.8rem', marginBottom: 6, color: 'var(--ink-primary)' }}>
               {activeLayer.title}
             </div>
-            <div style={{ display: 'grid', gap: 5 }}>
+            <div style={{ display: 'grid', gap: 4 }}>
               {activeLayer.legend.map((item) => (
                 <div key={item.value} style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                   <span
                     style={{
-                      width: 13,
-                      height: 13,
-                      borderRadius: 3,
+                      width: 12,
+                      height: 12,
+                      borderRadius: 1,
                       background: item.color === 'transparent' ? 'repeating-linear-gradient(45deg,#e2e8f0,#e2e8f0 3px,#fff 3px,#fff 6px)' : item.color,
-                      border: '1px solid rgba(15,23,42,0.2)',
+                      border: '1px solid rgba(15,23,42,0.22)',
                       flexShrink: 0,
                     }}
                   />
-                  <span style={{ fontSize: '0.76rem', color: 'var(--text-secondary)' }}>{item.label}</span>
+                  <span style={{ fontSize: '0.74rem', color: 'var(--ink-secondary)' }}>{item.label}</span>
                 </div>
               ))}
             </div>

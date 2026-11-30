@@ -45,12 +45,12 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
     <div style={{ display: 'grid', gap: 22 }}>
       {/* Local Source Directory Cards */}
       <div className="grid-3">
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, borderColor: 'var(--accent-emerald)' }}>
+        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, borderTop: '3px solid var(--forest-900)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10 }}>
             <span className="badge badge-emerald">
-              <FolderOpen size={13} /> Stage-C Final 10m Mosaic
+              <FolderOpen size={12} /> Stage-C 10 m Mosaic
             </span>
-            <span className="font-mono" style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+            <span className="font-mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
               3.29 GB · 16 Bands
             </span>
           </div>
@@ -58,9 +58,9 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             className="font-mono"
             style={{
               background: 'var(--bg-subtle)',
-              padding: '9px 12px',
-              borderRadius: 8,
-              fontSize: '0.78rem',
+              padding: '8px 10px',
+              borderRadius: 2,
+              fontSize: '0.74rem',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
@@ -72,32 +72,32 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             <button
               type="button"
               className="btn-dl"
-              style={{ padding: '4px 8px', fontSize: '0.74rem', flexShrink: 0 }}
+              style={{ padding: '4px 8px', fontSize: '0.72rem', flexShrink: 0 }}
               onClick={() => copyPath('stagec', SOURCE_PATHS.stageCMosaic)}
             >
-              {copiedKey === 'stagec' ? <Check size={13} /> : <Copy size={13} />}
+              {copiedKey === 'stagec' ? <Check size={12} /> : <Copy size={12} />}
               {copiedKey === 'stagec' ? 'Copied' : 'Copy'}
             </button>
           </div>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 2 }}>
             <button type="button" className="btn-dl" onClick={() => onPreviewLayer('stagec_prosopis_class')}>
-              <MapIcon size={14} /> View on Map
+              <MapIcon size={13} /> Inspect Layer
             </button>
             <a
               href="/api/download/raster?file=KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif"
               className="btn-dl btn-dl-primary"
             >
-              <Download size={14} /> Stream .TIF
+              <Download size={13} /> Download .TIF
             </a>
           </div>
         </div>
 
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, borderTop: '3px solid var(--slate-blue)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10 }}>
             <span className="badge badge-sky">
-              <FolderOpen size={13} /> Raster Source Repository
+              <FolderOpen size={12} /> Processed_Data Archive
             </span>
-            <span className="font-mono" style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+            <span className="font-mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
               16 GeoTIFFs (.tif)
             </span>
           </div>
@@ -105,9 +105,9 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             className="font-mono"
             style={{
               background: 'var(--bg-subtle)',
-              padding: '9px 12px',
-              borderRadius: 8,
-              fontSize: '0.78rem',
+              padding: '8px 10px',
+              borderRadius: 2,
+              fontSize: '0.74rem',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
@@ -119,26 +119,26 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             <button
               type="button"
               className="btn-dl"
-              style={{ padding: '4px 8px', fontSize: '0.74rem', flexShrink: 0 }}
+              style={{ padding: '4px 8px', fontSize: '0.72rem', flexShrink: 0 }}
               onClick={() => copyPath('proc', SOURCE_PATHS.processedData)}
             >
-              {copiedKey === 'proc' ? <Check size={13} /> : <Copy size={13} />}
+              {copiedKey === 'proc' ? <Check size={12} /> : <Copy size={12} />}
               {copiedKey === 'proc' ? 'Copied' : 'Copy'}
             </button>
           </div>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 2 }}>
             <a href="/api/download/raster?all=1" className="btn-dl btn-dl-primary">
-              <FileArchive size={15} /> All Processed_Data (.zip)
+              <FileArchive size={14} /> Download Archive (.zip)
             </a>
           </div>
         </div>
 
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, borderTop: '3px solid var(--ochre-700)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10 }}>
             <span className="badge badge-amber">
-              <FolderOpen size={13} /> Vector Shapefiles Repository
+              <FolderOpen size={12} /> Administrative Shapefiles
             </span>
-            <span className="font-mono" style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+            <span className="font-mono" style={{ fontSize: '0.75rem', color: 'var(--ink-muted)' }}>
               8 Shapefile Bundles
             </span>
           </div>
@@ -146,9 +146,9 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             className="font-mono"
             style={{
               background: 'var(--bg-subtle)',
-              padding: '9px 12px',
-              borderRadius: 8,
-              fontSize: '0.78rem',
+              padding: '8px 10px',
+              borderRadius: 2,
+              fontSize: '0.74rem',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
@@ -160,16 +160,16 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
             <button
               type="button"
               className="btn-dl"
-              style={{ padding: '4px 8px', fontSize: '0.74rem', flexShrink: 0 }}
+              style={{ padding: '4px 8px', fontSize: '0.72rem', flexShrink: 0 }}
               onClick={() => copyPath('shp', SOURCE_PATHS.shapefiles)}
             >
-              {copiedKey === 'shp' ? <Check size={13} /> : <Copy size={13} />}
+              {copiedKey === 'shp' ? <Check size={12} /> : <Copy size={12} />}
               {copiedKey === 'shp' ? 'Copied' : 'Copy'}
             </button>
           </div>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 2 }}>
             <a href="/api/download/shapefile?all=1" className="btn-dl btn-dl-primary">
-              <FileArchive size={15} /> All Shapefiles (.zip)
+              <FileArchive size={14} /> Download Archive (.zip)
             </a>
           </div>
         </div>
@@ -201,11 +201,11 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
               value={catFilter}
               onChange={(e) => setCatFilter(e.target.value)}
               style={{
-                padding: '8px 12px',
-                borderRadius: 9,
+                padding: '7px 11px',
+                borderRadius: 3,
                 border: '1px solid var(--border-strong)',
                 background: 'var(--bg-surface)',
-                fontSize: '0.84rem',
+                fontSize: '0.82rem',
               }}
             >
               {rasterCategories.map((c) => (
@@ -215,18 +215,18 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
           )}
 
           <div style={{ position: 'relative' }}>
-            <Search size={15} style={{ position: 'absolute', left: 10, top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
+            <Search size={14} style={{ position: 'absolute', left: 10, top: '50%', transform: 'translateY(-50%)', color: 'var(--ink-muted)' }} />
             <input
               type="text"
-              placeholder="Search datasets..."
+              placeholder="Filter datasets..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               style={{
-                padding: '8px 12px 8px 32px',
-                borderRadius: 9,
+                padding: '7px 11px 7px 30px',
+                borderRadius: 3,
                 border: '1px solid var(--border-strong)',
                 background: 'var(--bg-surface)',
-                fontSize: '0.84rem',
+                fontSize: '0.82rem',
                 minWidth: 220,
               }}
             />
@@ -253,7 +253,7 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
                 <tr key={r.id}>
                   <td>
                     <div style={{ fontWeight: 600 }}>{r.title}</div>
-                    <div className="font-mono" style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                    <div className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
                       {r.fileName}
                     </div>
                   </td>
@@ -262,7 +262,7 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
                   </td>
                   <td className="font-mono">{r.resolution}</td>
                   <td className="font-mono">{r.sizeMB} MB</td>
-                  <td style={{ maxWidth: 320, fontSize: '0.82rem', color: 'var(--text-secondary)' }}>{r.notes}</td>
+                  <td style={{ maxWidth: 320, fontSize: '0.8rem', color: 'var(--ink-secondary)' }}>{r.notes}</td>
                   <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
                     <div style={{ display: 'inline-flex', gap: 8 }}>
                       {r.layerId && (
@@ -308,14 +308,14 @@ export default function DownloadsSection({ onPreviewLayer }: Props) {
                 <tr key={s.id}>
                   <td>
                     <div style={{ fontWeight: 600 }}>{s.title}</div>
-                    <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: 2 }}>
+                    <div style={{ fontSize: '0.78rem', color: 'var(--ink-secondary)', marginTop: 2 }}>
                       {s.description}
                     </div>
                   </td>
                   <td><span className="badge badge-amber">{s.level}</span></td>
                   <td className="font-mono">{s.featureCount}</td>
                   <td className="font-mono">{s.crs}</td>
-                  <td className="font-mono" style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                  <td className="font-mono" style={{ fontSize: '0.74rem', color: 'var(--ink-muted)' }}>
                     {s.relativeDir}\{s.baseName}.shp
                   </td>
                   <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
