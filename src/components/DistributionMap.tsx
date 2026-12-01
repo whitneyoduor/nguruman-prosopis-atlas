@@ -53,15 +53,33 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
   const [showMagadi, setShowMagadi] = useState(true);
   const [showWards, setShowWards] = useState(true);
   const [showLandmarks, setShowLandmarks] = useState(true);
-  const [selectedCategory, setSelectedCategory] = useState<'all' | 'distribution' | 'dynamics' | 'quality'>('all');
+  const [selectedCategory, setSelectedCategory] = useState<'core' | 'dynamics' | 'quality' | 'all'>('core');
   const [cursorCoords, setCursorCoords] = useState<string>('1.88° S, 36.12° E');
   const [focusedWard, setFocusedWard] = useState<string>('Magadi');
 
+  const CORE_IDS = new Set([
+    'stagec_prosopis_class',
+    'stagec_prosopis_prob',
+    'stagec_vote_fraction',
+    'agreement_ndvi_rue',
+    'ecoclusters',
+    'hotspots',
+  ]);
+
   const activeLayer = layers.find((l) => l.id === activeLayerId) || layers[0];
 
-  const filteredLayers = layers.filter((l) =>
-    selectedCategory === 'all' ? true : l.category === selectedCategory
-  );
+  useEffect(() => {
+    if (activeLayerId && !CORE_IDS.has(activeLayerId) && selectedCategory === 'core') {
+      setSelectedCategory('all');
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeLayerId]);
+
+  const filteredLayers = layers.filter((l) => {
+    if (selectedCategory === 'core') return CORE_IDS.has(l.id);
+    if (selectedCategory === 'all') return true;
+    return l.category === selectedCategory;
+  });
 
   // Initialize Leaflet map once
   useEffect(() => {
@@ -247,15 +265,15 @@ export default function DistributionMap({ layers, activeLayerId, onSelectLayer }
             </span>
           </div>
           <div className="pill-group" style={{ width: '100%', justifyContent: 'space-between' }}>
-            {(['all', 'distribution', 'dynamics', 'quality'] as const).map((cat) => (
+            {(['core', 'dynamics', 'quality', 'all'] as const).map((cat) => (
               <button
                 key={cat}
                 type="button"
                 className={`pill-btn ${selectedCategory === cat ? 'active' : ''}`}
-                style={{ flex: 1, padding: '6px 6px', fontSize: '0.76rem', textTransform: 'capitalize' }}
+                style={{ flex: 1, padding: '6px 6px', fontSize: '0.74rem' }}
                 onClick={() => setSelectedCategory(cat)}
               >
-                {cat === 'all' ? 'All' : cat === 'distribution' ? 'Dist.' : cat === 'dynamics' ? 'Dynamics' : 'QA'}
+                {cat === 'core' ? 'Core (6)' : cat === 'dynamics' ? 'Historical' : cat === 'quality' ? 'QA' : 'All (19)'}
               </button>
             ))}
           </div>

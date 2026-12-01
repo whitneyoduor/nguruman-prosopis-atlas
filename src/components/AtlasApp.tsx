@@ -42,8 +42,8 @@ export default function AtlasApp({ layers }: Props) {
       {/* Institutional Classification Strip */}
       <div className="masthead-strip">
         <div className="container masthead-strip-inner font-mono">
-          <span>Kajiado West Rangeland Monitoring Program · Nguruman Escarpment &amp; Magadi Basin</span>
-          <span>Spatial Reference: EPSG:32736 / EPSG:4326 · Observation Window: 2000–2025</span>
+          <span>Nguruman &amp; Kajiado West Rangeland Monitoring · Kenya</span>
+          <span>Spatial Reference: EPSG:4326 · Survey: 2025 (with Historical Satellite Archive)</span>
         </div>
       </div>
 
@@ -52,15 +52,15 @@ export default function AtlasApp({ layers }: Props) {
         <div className="container nav-inner">
           <a href="#overview" className="nav-brand">
             <span className="nav-title">Nguruman Prosopis Observatory</span>
-            <span className="nav-subtitle">Geospatial Invasion Dynamics &amp; Rangeland Assessment</span>
+            <span className="nav-subtitle">Magadi Ward &amp; Kajiado West Subcounty</span>
           </a>
 
           <nav className="nav-links" aria-label="Primary navigation">
-            <a href="#overview" className="nav-link">Project Overview</a>
-            <a href="#findings" className="nav-link">Research Findings</a>
-            <a href="#distribution" className="nav-link">Distribution Atlas</a>
+            <a href="#overview" className="nav-link">Overview</a>
+            <a href="#findings" className="nav-link">Findings</a>
+            <a href="#distribution" className="nav-link">Distribution Map</a>
             <a href="#dynamics" className="nav-link">Invasion Dynamics</a>
-            <a href="#downloads" className="nav-link">Spatial Repository</a>
+            <a href="#downloads" className="nav-link">Datasets</a>
           </nav>
 
           <a href="#downloads" className="nav-cta">
@@ -75,69 +75,55 @@ export default function AtlasApp({ layers }: Props) {
           <div className="hero-grid">
             <div>
               <div className="hero-kicker">
-                Magadi Ward · Kajiado West Subcounty, Kenya
+                Nguruman Escarpment &amp; Magadi Ward · 2025 Assessment
               </div>
               <h1>
-                <em>Prosopis juliflora</em> Distribution and Multi-Decadal Rangeland Dynamics in Nguruman
+                <em>Prosopis juliflora</em> Distribution and Rangeland Dynamics in Nguruman
               </h1>
               <p className="hero-lead">
-                The Nguruman landscape occupies the western floor and footslopes of the southern Kenyan Rift
-                Valley within Magadi Ward, linking the Nguruman Escarpment catchments and the Ewaso Ng’iro
-                South alluvial floodplain to semi-arid pastoral commons. Following dryland introductions of{' '}
-                <em>Prosopis juliflora</em> (<em>Mathenge</em>), deep-rooted evergreen thickets have
-                progressively colonized riparian corridors and grazing lands, suppressing native herbaceous
-                forage while decoupling canopy greenness from seasonal rainfall variability.
-              </p>
-              <p className="hero-lead" style={{ marginBottom: 24 }}>
-                This portal integrates a <strong>10 m Stage-C multi-model ensemble classification</strong>{' '}
-                (Sentinel-2 tiles T36MZC and T36MZD) with a harmonized <strong>25-year time series</strong>{' '}
-                (2000–2015 Landsat baseline and 2016–2025 Sentinel-2 / MODIS monitoring) of Normalized Difference
-                Vegetation Index (NDVI), Rain-Use Efficiency (RUE), and land-cover degradation surfaces.
+                Located in Magadi Ward (Kajiado West Subcounty), the Nguruman floodplain and escarpment
+                footslopes face rapid encroachment by invasive <em>Prosopis juliflora</em> (<em>Mathenge</em>),
+                which replaces native pastoral grasses along riparian corridors while maintaining dry-season
+                canopy greenness. Combining <strong>2025 field data and 10 m Sentinel-2 ensemble mapping</strong>{' '}
+                with a <strong>historical satellite archive (2000–2015 baseline &amp; 2016–2025 trends)</strong>,
+                this portal maps current invasion extent, historical spread, and downloadable spatial datasets.
               </p>
 
               <div className="hero-actions">
                 <a href="#distribution" className="btn-primary">
-                  Explore Distribution Maps
+                  Explore Distribution Map
                 </a>
                 <a href="#dynamics" className="btn-secondary">
-                  Examine Temporal Spread (2000–2025)
+                  View Invasion Dynamics
                 </a>
                 <a href="#downloads" className="btn-secondary">
-                  Access GeoTIFF &amp; Shapefile Archive
+                  Download Datasets
                 </a>
               </div>
             </div>
 
             <aside className="spec-panel" aria-label="Technical specifications">
-              <h2 className="spec-panel-title">Technical Study Specifications</h2>
+              <h2 className="spec-panel-title">Study Specifications</h2>
               <ul className="study-meta-list">
                 <li>
-                  <span>Focal Study Ward</span>
+                  <span>Focal Area</span>
                   <strong>Magadi Ward / Nguruman (2,384.7 km²)</strong>
                 </li>
                 <li>
-                  <span>Subcounty Domain</span>
+                  <span>Subcounty Extent</span>
                   <strong>Kajiado West (7,940.5 km² · 5 Wards)</strong>
                 </li>
                 <li>
-                  <span>Stage-C 10 m Mosaic</span>
-                  <strong>Sentinel-2 Union (T36MZC + T36MZD)</strong>
+                  <span>2025 Ensemble Product</span>
+                  <strong>Stage-C 10 m Mosaic (p ≥ 0.615)</strong>
                 </li>
                 <li>
-                  <span>Ensemble Architecture</span>
-                  <strong>RF, XGB, HGB, Stacked Logit, MLP, TabPFN_V2</strong>
-                </li>
-                <li>
-                  <span>Calibrated Threshold</span>
-                  <strong className="font-mono">p ≥ 0.615 (16-Band Output)</strong>
-                </li>
-                <li>
-                  <span>Time-Series Epochs</span>
-                  <strong>2000–2015 Baseline · 2016–2025 Monitoring</strong>
+                  <span>Historical Archive</span>
+                  <strong>2000–2015 Baseline &amp; 2016–2025 Trends</strong>
                 </li>
                 <li>
                   <span>Spatial Reference</span>
-                  <strong className="font-mono">EPSG:32736 &amp; EPSG:4326</strong>
+                  <strong className="font-mono">EPSG:4326 (WGS 84)</strong>
                 </li>
               </ul>
             </aside>
@@ -146,30 +132,30 @@ export default function AtlasApp({ layers }: Props) {
           {/* Architectural Summary Metrics */}
           <div className="kpi-strip">
             <div className="kpi-card">
-              <div className="kpi-label">Stage-C Mapped Prosopis (10 m)</div>
+              <div className="kpi-label">2025 Mapped Prosopis (10 m)</div>
               <div className="kpi-val">{kwStageCTotalKm2} km²</div>
               <div className="kpi-sub">
-                {kwStageCTotalPct}% of two-tile mosaic · {magStageCTotalKm2} km² in Magadi Ward
+                {kwStageCTotalPct}% of mosaic · {magStageCTotalKm2} km² in Magadi Ward
               </div>
             </div>
 
             <div className="kpi-card">
-              <div className="kpi-label">Positive NDVI Trend Acceleration</div>
+              <div className="kpi-label">Historical Greening Shift</div>
               <div className="kpi-val">
                 {kwNdviBase?.pct ?? 1.7}% → {kwNdviMon10?.pct ?? 8.7}%
               </div>
               <div className="kpi-sub">
-                {kwNdviBase?.km2 ?? 137} km² (2000–15) to {kwNdviMon10?.km2 ?? 692} km² (2016–25)
+                {kwNdviBase?.km2 ?? 137} km² (2000–15) to {kwNdviMon10?.km2 ?? 692} km² (recent 10 m)
               </div>
             </div>
 
             <div className="kpi-card">
-              <div className="kpi-label">Dual-Decline Hotspot Concentration</div>
+              <div className="kpi-label">Dual-Decline Hotspots</div>
               <div className="kpi-val">
                 {magHot?.km2 ?? 4.0} / {kwHot?.km2 ?? 4.3} km²
               </div>
               <div className="kpi-sub">
-                93.0% of concurrent NDVI &amp; RUE decline lies in Magadi Ward
+                93.0% concentrated inside Magadi Ward
               </div>
             </div>
 
@@ -177,7 +163,7 @@ export default function AtlasApp({ layers }: Props) {
               <div className="kpi-label">Cross-Scale Concordance</div>
               <div className="kpi-val">{agr10v60?.pct ?? 95.4}%</div>
               <div className="kpi-sub">
-                10 m vs. 60 m agreement · {relMask?.pct ?? 80.2}% reliability mask
+                10 m vs. 60 m agreement · {relMask?.pct ?? 80.2}% reliable
               </div>
             </div>
           </div>
@@ -189,49 +175,41 @@ export default function AtlasApp({ layers }: Props) {
         <div className="container">
           <div className="section-header">
             <div>
-              <div className="section-kicker">Section 01 · Empirical Synthesis</div>
-              <h2 className="section-title">Research Findings &amp; Landscape Results</h2>
+              <div className="section-kicker">Section 01 · Research Findings</div>
+              <h2 className="section-title">Key Findings &amp; Ward Synthesis</h2>
               <p className="section-desc">
-                Quantitative synthesis across Kajiado West’s five administrative wards contrasting baseline
-                (2000–2015) and monitoring (2016–2025) vegetation trajectories with the 10 m Stage-C ensemble
-                classification.
+                Empirical results integrating the 2025 10 m Stage-C <em>Prosopis</em> classification with
+                historical satellite baseline (2000–2015) and monitoring trajectories.
               </p>
             </div>
           </div>
 
           <div className="finding-grid">
             <div className="finding-cell">
-              <div className="finding-num">FINDING 01 · CANOPY EXPANSION</div>
-              <h3 style={{ margin: '0 0 8px', fontSize: '1.12rem' }}>Fivefold Surge in Persistent Greening</h3>
-              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
-                During 2000–2015, significant positive NDVI trends occupied <strong>1.73% (137.3 km²)</strong>{' '}
-                of Kajiado West, with <strong>52.4% (72.0 km²)</strong> concentrated in Magadi Ward. By
-                2016–2025, positive NDVI trends expanded to <strong>692.4 km² (8.72%)</strong> at 10 m,
-                closely matching the <strong>565.0 km²</strong> mapped by the Stage-C <em>Prosopis</em>{' '}
-                ensemble (<strong>227.5 km²</strong> in Magadi Ward alone).
+              <div className="finding-num">01 · DISTRIBUTION</div>
+              <h3 style={{ margin: '0 0 6px', fontSize: '1.05rem' }}>Concentrated Floodplain Invasion</h3>
+              <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-secondary)' }}>
+                The 2025 Stage-C ensemble maps <strong>565.0 km²</strong> of <em>Prosopis</em> across the
+                mosaic, with <strong>227.5 km² (9.5% of ward area)</strong> concentrated in Magadi Ward.
               </p>
             </div>
 
             <div className="finding-cell">
-              <div className="finding-num">FINDING 02 · ECOHYDROLOGICAL SHIFT</div>
-              <h3 style={{ margin: '0 0 8px', fontSize: '1.12rem' }}>RUE Decoupling via Phreatophytic Roots</h3>
-              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
-                Baseline Rain-Use Efficiency (2000–2015) was dominated by decline (<strong>255.1 km²</strong>{' '}
-                vs. 42.7 km² positive). In 2016–2025, positive RUE trends expanded to{' '}
-                <strong>1,655.6 km² (20.85%)</strong> subcounty-wide and <strong>326.6 km²</strong> in
-                Magadi—reflecting deep-rooted woody thickets tapping alluvial groundwater and maintaining dry-season
-                greenness independent of rainfall.
+              <div className="finding-num">02 · ECOHYDROLOGY</div>
+              <h3 style={{ margin: '0 0 6px', fontSize: '1.05rem' }}>RUE Decoupling from Rainfall</h3>
+              <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-secondary)' }}>
+                Historical positive RUE rose from <strong>42.7 km²</strong> (2000–2015) to{' '}
+                <strong>1,655.6 km²</strong> recently, reflecting deep-rooted thickets accessing groundwater
+                independent of seasonal rains.
               </p>
             </div>
 
             <div className="finding-cell">
-              <div className="finding-num">FINDING 03 · RANGELAND DEGRADATION</div>
-              <h3 style={{ margin: '0 0 8px', fontSize: '1.12rem' }}>Localized Grazing Loss in Magadi Ward</h3>
-              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
-                Rangeland degradation in Magadi Ward intensified from <strong>7.64% (182.3 km²)</strong> in
-                2000–2015 to <strong>11.27% (268.7 km²)</strong> in 2015–2022, the highest proportion of any
-                ward in Kajiado West. Furthermore, <strong>93.0%</strong> of concurrent NDVI and RUE decline
-                hotspots (<strong>4.0 of 4.3 km²</strong>) are located inside Magadi Ward.
+              <div className="finding-num">03 · DEGRADATION</div>
+              <h3 style={{ margin: '0 0 6px', fontSize: '1.05rem' }}>Magadi Hotspot Concentration</h3>
+              <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-secondary)' }}>
+                Rangeland degradation in Magadi climbed from <strong>7.6%</strong> to <strong>11.3%</strong>,
+                and <strong>93.0%</strong> of concurrent NDVI &amp; RUE decline hotspots lie within the ward.
               </p>
             </div>
           </div>
@@ -245,22 +223,22 @@ export default function AtlasApp({ layers }: Props) {
         <div className="container">
           <div className="section-header">
             <div>
-              <div className="section-kicker">Section 02 · Interactive Cartography (Map 1)</div>
+              <div className="section-kicker">Section 02 · Interactive Distribution Atlas</div>
               <h2 className="section-title">
-                <em>Prosopis</em> Distribution, Probability &amp; Ecological Stratification
+                <em>Prosopis</em> Distribution &amp; Diagnostic Surfaces
               </h2>
               <p className="section-desc">
-                Pan, zoom, and inspect the 10 m Stage-C ensemble outputs alongside NDVI–RUE agreement, baseline
-                ecological clusters, and quality masks overlaid on Magadi Ward and Kajiado West boundaries.
+                Zoom, pan, and explore the 2025 10 m Stage-C <em>Prosopis</em> map alongside diagnostic
+                agreement, ecological clusters, and decline hotspots in <code className="font-mono">EPSG:4326</code>.
               </p>
             </div>
             <div className="pill-group">
               {[
-                { id: 'stagec_prosopis_class', label: 'Stage-C Prosopis (10m)' },
-                { id: 'stagec_prosopis_prob', label: 'Calibrated Probability' },
+                { id: 'stagec_prosopis_class', label: '2025 Prosopis (10m)' },
+                { id: 'stagec_prosopis_prob', label: 'Probability' },
                 { id: 'agreement_ndvi_rue', label: 'NDVI vs. RUE' },
                 { id: 'ecoclusters', label: 'EcoClusters' },
-                { id: 'hotspots', label: 'Decline Hotspots' },
+                { id: 'hotspots', label: 'Hotspots' },
               ].map((btn) => (
                 <button
                   key={btn.id}
@@ -287,12 +265,12 @@ export default function AtlasApp({ layers }: Props) {
         <div className="container">
           <div className="section-header">
             <div>
-              <div className="section-kicker">Section 03 · Spatiotemporal Trajectory (Map 2)</div>
-              <h2 className="section-title">Invasion Dynamics: Temporal Expansion (2000–2025)</h2>
+              <div className="section-kicker">Section 03 · Historical Invasion Dynamics</div>
+              <h2 className="section-title">Spread Over Time (Historical Archive)</h2>
               <p className="section-desc">
-                Compare the <strong>2000–2015 Baseline</strong> (left) directly against{' '}
-                <strong>2016–2025 Monitoring</strong> (right) using the synchronized split-screen divider, or
-                step through the multi-epoch timeline sequence.
+                Compare the <strong>Historical Baseline (2000–2015)</strong> against{' '}
+                <strong>Recent Monitoring (2016–2025)</strong> using the synchronized split-screen divider
+                or temporal sequence player.
               </p>
             </div>
           </div>
@@ -306,16 +284,15 @@ export default function AtlasApp({ layers }: Props) {
         <div className="container">
           <div className="section-header">
             <div>
-              <div className="section-kicker">Section 04 · Open Data Repository</div>
-              <h2 className="section-title">Spatial Datasets &amp; Archive Downloads</h2>
+              <div className="section-kicker">Section 04 · Spatial Data Repository</div>
+              <h2 className="section-title">Datasets &amp; Downloads</h2>
               <p className="section-desc">
-                Direct repository links to the Stage-C 10 m mosaic, processed GeoTIFF time-series layers
-                (<code className="font-mono">Proccessed_Data</code>), and administrative Shapefiles
-                (<code className="font-mono">shapefiles</code>). Compatible with QGIS, ArcGIS Pro, and Python/GDAL.
+                Download the 2025 Stage-C 10 m mosaic, historical GeoTIFF rasters (<code className="font-mono">Proccessed_Data</code>),
+                and administrative boundaries (<code className="font-mono">shapefiles</code>).
               </p>
             </div>
             <span className="badge badge-emerald" style={{ padding: '5px 10px' }}>
-              EPSG:32736 &amp; EPSG:4326 · Direct Stream
+              EPSG:4326 · Direct Download
             </span>
           </div>
 
@@ -324,18 +301,18 @@ export default function AtlasApp({ layers }: Props) {
       </section>
 
       {/* Institutional Footer */}
-      <footer style={{ background: 'var(--forest-900)', color: '#cbd5cf', padding: '28px 0', fontSize: '0.82rem' }}>
+      <footer style={{ background: 'var(--forest-900)', color: '#cbd5cf', padding: '24px 0', fontSize: '0.8rem' }}>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
           <div>
-            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: '0.98rem', color: '#ffffff' }}>
+            <strong style={{ color: '#ffffff', fontFamily: 'var(--font-serif)', fontSize: '0.94rem' }}>
               Nguruman Prosopis Observatory
-            </div>
-            <div style={{ color: '#9ca8a1', marginTop: 3 }}>
-              Magadi Ward &amp; Kajiado West Subcounty · Landsat, Sentinel-2 &amp; MODIS Multi-Sensor Archive (2000–2025)
-            </div>
+            </strong>
+            <span style={{ color: '#9ca8a1', marginLeft: 12 }}>
+              Magadi Ward &amp; Kajiado West · 2025 Assessment &amp; Historical Satellite Archive
+            </span>
           </div>
-          <div className="font-mono" style={{ fontSize: '0.73rem', color: '#9ca8a1', textAlign: 'right' }}>
-            <div>Datasets: Proccessed_Data · shapefiles · KajiadoWest_Prosopis_StageC_FINAL_2tile_mosaic_10m.tif</div>
+          <div className="font-mono" style={{ fontSize: '0.72rem', color: '#9ca8a1' }}>
+            Spatial Reference: EPSG:4326
           </div>
         </div>
       </footer>
