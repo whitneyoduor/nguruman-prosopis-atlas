@@ -27,8 +27,8 @@ export default function FindingsSection({ layers }: Props) {
       mon: getCls(byId.ndvi_mon_30m, scope, '1').km2,
       basePct: getCls(byId.ndvi_base, scope, '1').pct,
       monPct: getCls(byId.ndvi_mon_30m, scope, '1').pct,
-      colorBase: '#9ec5b0',
-      colorMon: '#173d2c',
+      colorBase: '#a8cab8',
+      colorMon: '#1b4d3e',
     },
     {
       label: 'NDVI Decline (-1)',
@@ -36,8 +36,8 @@ export default function FindingsSection({ layers }: Props) {
       mon: getCls(byId.ndvi_mon_30m, scope, '-1').km2,
       basePct: getCls(byId.ndvi_base, scope, '-1').pct,
       monPct: getCls(byId.ndvi_mon_30m, scope, '-1').pct,
-      colorBase: '#e3a5a6',
-      colorMon: '#9f1d22',
+      colorBase: '#e2a6a6',
+      colorMon: '#9e2a2b',
     },
     {
       label: 'RUE Positive (+1)',
@@ -45,8 +45,8 @@ export default function FindingsSection({ layers }: Props) {
       mon: getCls(byId.rue_mon_60m, scope, '1').km2,
       basePct: getCls(byId.rue_base, scope, '1').pct,
       monPct: getCls(byId.rue_mon_60m, scope, '1').pct,
-      colorBase: '#9dbbd2',
-      colorMon: '#1e4b6e',
+      colorBase: '#a5c5d8',
+      colorMon: '#1d5672',
     },
     {
       label: 'RUE Decline (-1)',
@@ -54,8 +54,8 @@ export default function FindingsSection({ layers }: Props) {
       mon: getCls(byId.rue_mon_60m, scope, '-1').km2,
       basePct: getCls(byId.rue_base, scope, '-1').pct,
       monPct: getCls(byId.rue_mon_60m, scope, '-1').pct,
-      colorBase: '#dfc19c',
-      colorMon: '#8f4f12',
+      colorBase: '#e3c39e',
+      colorMon: '#9c5416',
     },
     {
       label: 'Degradation (-1)',
@@ -63,7 +63,7 @@ export default function FindingsSection({ layers }: Props) {
       mon: getCls(byId.deg_2015_2022, scope, '-1').km2,
       basePct: getCls(byId.lcc_deg_2000_2015, scope, '-1').pct,
       monPct: getCls(byId.deg_2015_2022, scope, '-1').pct,
-      colorBase: '#d48d8e',
+      colorBase: '#d89a9a',
       colorMon: '#7f1d1d',
     },
   ];

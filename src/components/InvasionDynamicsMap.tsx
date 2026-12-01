@@ -301,12 +301,13 @@ export default function InvasionDynamicsMap({ layers }: Props) {
                 top: 12,
                 left: 54,
                 zIndex: 650,
-                background: 'rgba(20, 26, 23, 0.92)',
-                color: '#f8fafc',
+                background: 'rgba(21, 33, 28, 0.92)',
+                color: '#fcfbf7',
                 padding: '5px 10px',
                 borderRadius: 2,
                 fontSize: '0.74rem',
                 fontWeight: 600,
+                borderLeft: '3px solid var(--ochre-500)',
               }}
             >
               LEFT · {cfg.leftLabel}
@@ -318,12 +319,13 @@ export default function InvasionDynamicsMap({ layers }: Props) {
                 top: 12,
                 right: 14,
                 zIndex: 650,
-                background: 'rgba(16, 42, 30, 0.94)',
-                color: '#f8fafc',
+                background: 'rgba(19, 56, 44, 0.94)',
+                color: '#fcfbf7',
                 padding: '5px 10px',
                 borderRadius: 2,
                 fontSize: '0.74rem',
                 fontWeight: 600,
+                borderLeft: '3px solid #6ee7b7',
               }}
             >
               RIGHT · {cfg.rightLabel}

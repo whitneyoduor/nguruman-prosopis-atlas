@@ -219,7 +219,7 @@ export default function AtlasApp({ layers }: Props) {
       </section>
 
       {/* Interactive Distribution Map */}
-      <section id="distribution" className="section section-alt">
+      <section id="distribution" className="section section-mist">
         <div className="container">
           <div className="section-header">
             <div>
@@ -261,7 +261,7 @@ export default function AtlasApp({ layers }: Props) {
       </section>
 
       {/* Invasion Dynamics Over Time */}
-      <section id="dynamics" className="section">
+      <section id="dynamics" className="section section-sand">
         <div className="container">
           <div className="section-header">
             <div>
@@ -280,7 +280,7 @@ export default function AtlasApp({ layers }: Props) {
       </section>
 
       {/* Spatial Datasets & Downloads */}
-      <section id="downloads" className="section section-alt" style={{ borderBottom: 'none' }}>
+      <section id="downloads" className="section" style={{ borderBottom: 'none' }}>
         <div className="container">
           <div className="section-header">
             <div>
@@ -301,17 +301,17 @@ export default function AtlasApp({ layers }: Props) {
       </section>
 
       {/* Institutional Footer */}
-      <footer style={{ background: 'var(--forest-900)', color: '#cbd5cf', padding: '24px 0', fontSize: '0.8rem' }}>
+      <footer style={{ background: 'var(--forest-900)', color: '#dce5df', padding: '26px 0', fontSize: '0.8rem', borderTop: '3px solid var(--ochre-500)' }}>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
           <div>
-            <strong style={{ color: '#ffffff', fontFamily: 'var(--font-serif)', fontSize: '0.94rem' }}>
+            <strong style={{ color: '#fcfbf7', fontFamily: 'var(--font-serif)', fontSize: '0.96rem' }}>
               Nguruman Prosopis Observatory
             </strong>
-            <span style={{ color: '#9ca8a1', marginLeft: 12 }}>
+            <span style={{ color: '#b7c7be', marginLeft: 12 }}>
               Magadi Ward &amp; Kajiado West · 2025 Assessment &amp; Historical Satellite Archive
             </span>
           </div>
-          <div className="font-mono" style={{ fontSize: '0.72rem', color: '#9ca8a1' }}>
+          <div className="font-mono" style={{ fontSize: '0.72rem', color: '#e6c8a8' }}>
             Spatial Reference: EPSG:4326
           </div>
         </div>
