@@ -325,10 +325,43 @@ h1, h2, h3, .font-serif {
 }
 
 /* Architectural Metric Strip with Coordinated Top Accents */
+.partner-strip {
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px solid var(--border-hairline);
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.partner-strip-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+  width: 100%;
+}
+
+.partner-logo {
+  display: block;
+  object-fit: contain;
+  width: auto;
+  filter: saturate(0.95);
+  transition: opacity 0.15s;
+}
+
+.partner-logo:hover {
+  opacity: 0.85;
+}
+
 .kpi-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin-top: 34px;
+  margin-top: 18px;
   border: 1px solid var(--border-hairline);
   background: var(--bg-surface);
   box-shadow: 0 2px 10px rgba(19, 56, 44, 0.04);

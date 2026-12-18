@@ -7,9 +7,9 @@ const serifFont = Source_Serif_4({ subsets: ['latin'], variable: '--font-serif' 
 const monoFont = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' });
 
 export const metadata: Metadata = {
-  title: 'Nguruman Prosopis Observatory | Hamburg · icipe · EO AFRICA / ESA',
+  title: 'Nguruman Prosopis Observatory | Kajiado West Rangeland Monitoring Program',
   description:
-    'Multi-sensor geospatial observatory (University of Hamburg, icipe, EO AFRICA / ESA) tracking Prosopis juliflora distribution (10 m Stage-C ensemble) and rangeland dynamics in Nguruman and Kajiado West, Kenya.',
+    'Multi-sensor geospatial observatory tracking Prosopis juliflora distribution (10 m Stage-C ensemble) and 2000–2025 rangeland dynamics in Nguruman and Kajiado West, Kenya.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

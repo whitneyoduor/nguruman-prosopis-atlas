@@ -42,8 +42,8 @@ export default function AtlasApp({ layers }: Props) {
       {/* Institutional Classification Strip */}
       <div className="masthead-strip">
         <div className="container masthead-strip-inner font-mono">
-          <span>University of Hamburg · icipe · EO AFRICA / ESA</span>
-          <span>Spatial Reference: EPSG:4326 · 2025 Survey &amp; Historical Archive</span>
+          <span>Nguruman &amp; Kajiado West Rangeland Monitoring · Kenya</span>
+          <span>Spatial Reference: EPSG:4326 · Survey: 2025 (with Historical Satellite Archive)</span>
         </div>
       </div>
 
@@ -106,10 +106,6 @@ export default function AtlasApp({ layers }: Props) {
               <h2 className="spec-panel-title">Study Specifications</h2>
               <ul className="study-meta-list">
                 <li>
-                  <span>Partner Institutions</span>
-                  <strong>University of Hamburg · icipe · EO AFRICA / ESA</strong>
-                </li>
-                <li>
                   <span>Focal Area</span>
                   <strong>Magadi Ward / Nguruman (2,384.7 km²)</strong>
                 </li>
@@ -131,6 +127,36 @@ export default function AtlasApp({ layers }: Props) {
                 </li>
               </ul>
             </aside>
+          </div>
+
+          {/* Institutional Partner Logos */}
+          <div className="partner-strip" aria-label="Partner Institutions">
+            <div className="partner-strip-logos">
+              <img
+                src="/logos/uhh.svg"
+                alt="Universität Hamburg"
+                className="partner-logo"
+                style={{ height: 42 }}
+              />
+              <img
+                src="/logos/icipe.png"
+                alt="icipe — International Centre of Insect Physiology and Ecology"
+                className="partner-logo"
+                style={{ height: 40 }}
+              />
+              <img
+                src="/logos/eoafrica.png"
+                alt="EO AFRICA"
+                className="partner-logo"
+                style={{ height: 46 }}
+              />
+              <img
+                src="/logos/esa.svg"
+                alt="European Space Agency (ESA)"
+                className="partner-logo"
+                style={{ height: 34 }}
+              />
+            </div>
           </div>
 
           {/* Architectural Summary Metrics */}
@@ -306,7 +332,7 @@ export default function AtlasApp({ layers }: Props) {
 
       {/* Institutional Footer */}
       <footer style={{ background: 'var(--forest-900)', color: '#dce5df', padding: '26px 0', fontSize: '0.8rem', borderTop: '3px solid var(--ochre-500)' }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16, alignItems: 'center' }}>
+        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
           <div>
             <strong style={{ color: '#fcfbf7', fontFamily: 'var(--font-serif)', fontSize: '0.96rem' }}>
               Nguruman Prosopis Observatory
@@ -314,9 +340,6 @@ export default function AtlasApp({ layers }: Props) {
             <span style={{ color: '#b7c7be', marginLeft: 12 }}>
               Magadi Ward &amp; Kajiado West · 2025 Assessment &amp; Historical Satellite Archive
             </span>
-            <div style={{ color: '#dce5df', marginTop: 4, fontSize: '0.76rem' }}>
-              Research Collaboration: University of Hamburg · icipe · EO AFRICA / ESA
-            </div>
           </div>
           <div className="font-mono" style={{ fontSize: '0.72rem', color: '#e6c8a8' }}>
             Spatial Reference: EPSG:4326
