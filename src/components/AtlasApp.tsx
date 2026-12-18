@@ -42,8 +42,8 @@ export default function AtlasApp({ layers }: Props) {
       {/* Institutional Classification Strip */}
       <div className="masthead-strip">
         <div className="container masthead-strip-inner font-mono">
-          <span>Nguruman &amp; Kajiado West Rangeland Monitoring · Kenya</span>
-          <span>Spatial Reference: EPSG:4326 · Survey: 2025 (with Historical Satellite Archive)</span>
+          <span>University of Hamburg · icipe · EO AFRICA / ESA</span>
+          <span>Spatial Reference: EPSG:4326 · 2025 Survey &amp; Historical Archive</span>
         </div>
       </div>
 
@@ -105,6 +105,10 @@ export default function AtlasApp({ layers }: Props) {
             <aside className="spec-panel" aria-label="Technical specifications">
               <h2 className="spec-panel-title">Study Specifications</h2>
               <ul className="study-meta-list">
+                <li>
+                  <span>Partner Institutions</span>
+                  <strong>University of Hamburg · icipe · EO AFRICA / ESA</strong>
+                </li>
                 <li>
                   <span>Focal Area</span>
                   <strong>Magadi Ward / Nguruman (2,384.7 km²)</strong>
@@ -302,7 +306,7 @@ export default function AtlasApp({ layers }: Props) {
 
       {/* Institutional Footer */}
       <footer style={{ background: 'var(--forest-900)', color: '#dce5df', padding: '26px 0', fontSize: '0.8rem', borderTop: '3px solid var(--ochre-500)' }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
+        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16, alignItems: 'center' }}>
           <div>
             <strong style={{ color: '#fcfbf7', fontFamily: 'var(--font-serif)', fontSize: '0.96rem' }}>
               Nguruman Prosopis Observatory
@@ -310,6 +314,9 @@ export default function AtlasApp({ layers }: Props) {
             <span style={{ color: '#b7c7be', marginLeft: 12 }}>
               Magadi Ward &amp; Kajiado West · 2025 Assessment &amp; Historical Satellite Archive
             </span>
+            <div style={{ color: '#dce5df', marginTop: 4, fontSize: '0.76rem' }}>
+              Research Collaboration: University of Hamburg · icipe · EO AFRICA / ESA
+            </div>
           </div>
           <div className="font-mono" style={{ fontSize: '0.72rem', color: '#e6c8a8' }}>
             Spatial Reference: EPSG:4326
